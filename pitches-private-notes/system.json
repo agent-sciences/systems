@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "pitches-private-notes",
+  "name": "Work independently",
+  "description": "You write children's fiction. An editor wants story ideas they would actually commission. The bear should have an interesting problem and something to do about it. Each writer sees only their own draft and note, at every step.",
+  "inputs": [
+    {
+      "id": "prompt",
+      "name": "Story prompt",
+      "shared": true
+    }
+  ],
+  "outputName": "Each writer's final pitches for the editor.",
+  "outputStepId": "pitch",
+  "steps": [
+    {
+      "kind": "parallel",
+      "members": 3,
+      "roles": [
+        "Writer A",
+        "Writer B",
+        "Writer C"
+      ],
+      "id": "draft",
+      "name": "Draft",
+      "inputs": [
+        "$input:prompt"
+      ],
+      "task": "Independently sketch one possible story for the prompt, in at most 20 words. Return one draft labeled with your writer identity. The coordinator collects the three records in writer order.",
+      "outputLabel": "Three labeled drafts"
+    },
+    {
+      "kind": "map",
+      "maxItems": 3,
+      "id": "review",
+      "name": "Review",
+      "inputs": [
+        "draft"
+      ],
+      "task": "Reread your own draft. Make a private editorial note of five to forty words about what could be questioned, developed or changed, and what would make the story worth reading. Suggest a specific change to the obstacle, the bear's actions, or the ending. Keep the writer identity on your note. Return your original draft alongside your note, as a single record for that writer.",
+      "outputLabel": "Three labeled drafts with notes"
+    },
+    {
+      "kind": "map",
+      "maxItems": 3,
+      "id": "pitch",
+      "name": "Pitch",
+      "inputs": [
+        "review"
+      ],
+      "task": "Review your own draft and your note. You can keep, revise or replace your idea. Submit the one or two pitches you would send to the editor. Each finished pitch is one sentence of five to 25 words. Keep your writer identity; all writers submit before any final pitches are revealed. Retain each submission separately.",
+      "outputLabel": "Each writer's final pitches"
+    }
+  ]
+}

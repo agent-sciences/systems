@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "name": "Agent Systems",
+  "description": "Ready-to-run multi-agent workflows grounded in Agent Management Science. Click any workflow to see its diagram and copy a 3-line prompt for ChatGPT or Claude, or open the whole collection in Studio.",
+  "workflows": [
+    {
+      "id": "prover",
+      "name": "The prover",
+      "description": "A simplified teaching version of the Agent Management Science prover: agents explore a math problem separately, a team works out a proof together, and an outside judge accepts the proof or sends it back.",
+      "path": "prover",
+      "revision": "b0cfd6663661"
+    },
+    {
+      "id": "write-a-story",
+      "name": "Write a story",
+      "description": "Turns a topic into a short story: comes up with several unusual premises, picks the best one, then writes and edits the story.",
+      "path": "write-a-story",
+      "revision": "af5a18020fd2"
+    },
+    {
+      "id": "prepare-meeting-minutes",
+      "name": "Prepare meeting minutes",
+      "description": "Turns a meeting transcript into minutes: pulls out decisions, action items and open questions separately, drafts the minutes, then checks every item against the transcript.",
+      "path": "prepare-meeting-minutes",
+      "revision": "6ba14d41e7a5"
+    },
+    {
+      "id": "create-an-image",
+      "name": "Create an image",
+      "description": "Turns a concept into an image: explores three visual directions, picks the strongest, checks the brief, then generates the image.",
+      "path": "create-an-image",
+      "revision": "94a7ff74f4d3"
+    },
+    {
+      "id": "review-a-draft",
+      "name": "Review a draft",
+      "description": "Reviews a draft from three angles: three reviewers read it separately, their feedback is combined without hiding disagreements, and the review is checked against the draft.",
+      "path": "review-a-draft",
+      "revision": "bddb7579452c"
+    },
+    {
+      "id": "pitches-private-notes",
+      "name": "Work independently",
+      "description": "You write children's fiction. An editor wants story ideas they would actually commission. The bear should have an interesting problem and something to do about it. Each writer sees only their own draft and note, at every step.",
+      "path": "pitches-private-notes",
+      "revision": "59b822591d46"
+    },
+    {
+      "id": "pitches-shared-feedback",
+      "name": "Exchange feedback",
+      "description": "You write children's fiction. An editor wants story ideas they would actually commission. The bear should have an interesting problem and something to do about it. Writers read each other's drafts and notes, and never each other's final pitches.",
+      "path": "pitches-shared-feedback",
+      "revision": "12361bf3c1da"
+    },
+    {
+      "id": "repair-flat",
+      "name": "Flat iteration",
+      "description": "Three engineers repair one reported bug in four passes, taken in the order A, B, C, B. Each pass sees the current app.py and check.py, and the notes and check output of the passes before. To change the source, give a complete replacement of app.py. To run a check, give a complete test script, check.py. Keep unrelated public behavior.",
+      "path": "repair-flat",
+      "revision": "18a62650c382"
+    },
+    {
+      "id": "repair-pipeline",
+      "name": "Design–build–test",
+      "description": "Three engineers repair one reported bug in four passes, taken in the order A, B, C, B. Each pass sees the current app.py and check.py, and the notes and check output of the passes before. To change the source, give a complete replacement of app.py. To run a check, give a complete test script, check.py. Keep unrelated public behavior.",
+      "path": "repair-pipeline",
+      "revision": "91c5771067e2"
+    },
+    {
+      "id": "checkout-receipts",
+      "name": "Receipts only",
+      "description": "Replay the store's records. Use only the receipts supplied in the input, and write each edit as one of the listed return expressions.",
+      "path": "checkout-receipts",
+      "revision": "6783c3191104"
+    },
+    {
+      "id": "checkout-counterfactual",
+      "name": "Add a counterfactual",
+      "description": "Replay the store's records. Use only the receipts supplied in the input, and write each edit as one of the listed return expressions.",
+      "path": "checkout-counterfactual",
+      "revision": "effc816fa074"
+    }
+  ]
+}

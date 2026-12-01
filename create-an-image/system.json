@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 3,
+  "id": "create-an-image",
+  "name": "Create an image",
+  "description": "Turns a concept into an image: explores three visual directions, picks the strongest, checks the brief, then generates the image.",
+  "inputs": [
+    {
+      "id": "concept",
+      "name": "Concept",
+      "sample": "A cozy lighthouse kept by a bear at dusk",
+      "shared": false,
+      "required": true
+    }
+  ],
+  "outputName": "Final image and art direction notes",
+  "outputStepId": "render",
+  "steps": [
+    {
+      "id": "directions",
+      "kind": "parallel",
+      "name": "Explore directions",
+      "members": 3,
+      "task": "Pitch one distinct visual composition for the concept: specify camera framing, lighting, color palette, focal detail, and mood.",
+      "roles": [
+        "Cinematic wide shot emphasizing atmosphere, scale, and dramatic light.",
+        "Storybook illustration emphasizing warm handcrafted texture and character detail.",
+        "Graphic editorial poster emphasizing bold silhouette, negative space, and color contrast."
+      ],
+      "inputs": [
+        "$input:concept"
+      ],
+      "outputLabel": "3 visual pitches"
+    },
+    {
+      "id": "brief",
+      "kind": "choose",
+      "name": "Write image brief",
+      "keepCount": 1,
+      "task": "Select the strongest visual direction for the concept and expand it into a crisp, concrete image-generation prompt (subject, setting, lighting, composition, style, and details to avoid). Drop the unselected directions.",
+      "inputs": [
+        "$input:concept",
+        "directions"
+      ],
+      "outputLabel": "Image brief"
+    },
+    {
+      "id": "brief-check",
+      "kind": "check",
+      "name": "Check image brief",
+      "strategy": "criteria",
+      "criterion": "Accept only if the brief is faithful to the concept, free of conflicting style cues, and visually specific; reject with exact ambiguities if cluttered.",
+      "evaluators": 1,
+      "retry": {
+        "targetStepId": "brief",
+        "maxRetries": 1,
+        "onExhausted": "Proceed with the clearest brief and note any remaining trade-off."
+      },
+      "inputs": [
+        "$input:concept",
+        "brief"
+      ],
+      "outputLabel": "Checked brief"
+    },
+    {
+      "id": "render",
+      "kind": "single",
+      "name": "Generate image",
+      "outputMode": "single",
+      "task": "Generate the final image directly from the checked image brief using your image generation tool. Present the rendered image along with a 2-sentence summary of the chosen visual direction.",
+      "capabilities": [
+        "image-generation"
+      ],
+      "executionContext": "main-session",
+      "inputs": [
+        "brief-check"
+      ],
+      "outputLabel": "Final image"
+    }
+  ],
+  "exampleRun": {
+    "revision": "94a7ff74f4d3",
+    "model": "ChatGPT GPT-6.2 Astra Extra High",
+    "mode": "5 fresh subagents + main session (ChatGPT Work)",
+    "stats": "~2m 42s · 5 subagents + image · ACCEPT pass 1",
+    "output": "[Generated image \"The Evening Watch\" rendered inline in ChatGPT Work]\n\nThe Evening Watch\n\nAn open lighthouse window frames the bear keeper just as the wick catches, close enough to see the crooked stitches in its moss-green cuff. Watercolor washes carry the slate-blue sea into lilac dusk, while touches of amber gouache catch on the worn brass wheel and the keeper’s nose.",
+    "note": "Genuine recorded run (n = 1, 2026-12-01) in ChatGPT Work. 3 parallel pitch subagents, 1 selector subagent, and 1 outside check subagent (ACCEPT on pass 1), then main-session image render."
+  },
+  "layout": {
+    "directions": {
+      "x": 0,
+      "y": 40
+    },
+    "brief": {
+      "x": 320,
+      "y": 40
+    },
+    "brief-check": {
+      "x": 640,
+      "y": 40
+    },
+    "render": {
+      "x": 960,
+      "y": 40
+    }
+  }
+}

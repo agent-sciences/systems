@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "write-a-story",
+  "name": "Write a story",
+  "description": "Turns a topic into a short story: comes up with several unusual premises, picks the best one, then writes and edits the story.",
+  "inputs": [
+    {
+      "id": "topic",
+      "name": "Topic",
+      "sample": "A bear",
+      "shared": false,
+      "required": true
+    }
+  ],
+  "outputName": "Finished story",
+  "outputStepId": "edit",
+  "steps": [
+    {
+      "id": "premises",
+      "kind": "single",
+      "name": "Generate premises",
+      "outputMode": "unusual",
+      "itemCount": 5,
+      "task": "Invent distinct story premises with varied conflicts and a consequential choice for a character. Write two sentences per premise explaining who wants what and what gets in the way.",
+      "inputs": [
+        "$input:topic"
+      ],
+      "outputLabel": "Premises"
+    },
+    {
+      "id": "select",
+      "kind": "choose",
+      "name": "Choose a premise",
+      "keepCount": 1,
+      "task": "Ignore probability estimates. Choose the single premise where the topic forces the most interesting choice on a character, and expand it into one concrete paragraph (the pressure, the choice, and what changes afterward). Discard all unselected premises.",
+      "inputs": [
+        "premises"
+      ],
+      "outputLabel": "Winning sketch"
+    },
+    {
+      "id": "write",
+      "kind": "single",
+      "name": "Write the story",
+      "outputMode": "single",
+      "task": "Write an original 500–700 word short story from the winning sketch. Choose a point of view that lets the reader feel the choice and show its consequence.",
+      "inputs": [
+        "$input:topic",
+        "select"
+      ],
+      "outputLabel": "Draft"
+    },
+    {
+      "id": "edit",
+      "kind": "single",
+      "name": "Edit the story",
+      "outputMode": "single",
+      "task": "Edit for clarity, continuity, and economy while preserving the central choice and its consequence. Return the finished story with a title (500–700 words).",
+      "inputs": [
+        "select",
+        "write"
+      ],
+      "outputLabel": "Finished story"
+    }
+  ],
+  "exampleRun": {
+    "revision": "af5a18020fd2",
+    "model": "Claude Fable 5.2 High",
+    "mode": "4 fresh subagents (claude.ai Auto)",
+    "stats": "~4m 09s · 4 subagents",
+    "output": "Every Two Hours\n\nBy Wednesday night I knew the file by heart. G-417’s collar logs a position every two hours. From the third of September until the afternoon of the eleventh, every fix sat in the huckleberry basins on the far side of the pass, forty kilometres from the cutbank where Dale Pruett was found. Then the points came over the divide in a line, down the Kispiox drainage, and stopped at him.\n\nThe pathologist’s first estimate was the ninth. It was set aside because my brother told the RCMP he had seen Dale at the landing on the morning of the tenth, strapping a jerry can to the quad. Cal’s morning pushed the death late enough to meet the bear’s arrival. A sow who kills a surveyor gets a helicopter at first light Thursday. A sow who crosses a pass to a two-day-old carcass is doing what I have watched her do for three seasons with moose.\n\nSo the file cleared her, provided Dale was already dead on the ninth. Provided Cal had seen nobody.\n\nI drove out to his trailer with the laptop on the passenger seat. He had the porch light off and the television on with no sound. I told him where she’d been and on which days. “Tell me about the tenth,” I said.\n\nHe looked at the laptop instead of me. He never asked what a collar could prove. That was when I knew, before he said anything.\n\n“They’ve already got their answer,” he said. “Everybody’s settled. It’s a bear, Tess. There’s more of them.”\n\n“There’s one of her.”\n\n“You lose a file. Batteries die. You told me yourself half those collars quit.”\n\nI waited for him to give me a reason I could carry instead, a mix-up of days, a different man at the landing. He picked at the tape on his thumb. He had packed gear for Dale all summer, and I knew he was owed for most of it, because Mom had been covering his pad rent.\n\n“You could just not,” he said. “That’s all I’m asking. You don’t have to do anything.”\n\nI said I’d see him, which was what we always said.\n\nI didn’t go home. I parked behind the conservation office, where the wifi reaches the lot, and sat with the heater ticking. At four I attached the file and wrote three sentences to the conservation officer and the constable: the dates, the distance, and that the first estimate should be looked at again alongside the statement that replaced it. I did not write my brother’s name. I didn’t need to. I pressed send and watched the bar fill.\n\nI kept the laptop open on my knees and waited. At 5:40 the sky over the ridge was the grey of a dishrag and the reply came in, one line. Flight stood down pending review. I shut the lid and found I’d had one hand on the wheel the whole time, parked.\n\nIt took six days. Cal told them he and Dale had argued over wages on the ninth, at the top of the cutbank, that Dale stepped back and went over, that he looked down for a while and then drove to town and made up a morning. They charged him. I heard it from the constable. My mother has not picked up since. I call each Sunday and let the phone ring its full count before the machine takes it.\n\nG-417 denned in November on a north slope above the basins. Not one fix that autumn, or after she came out in spring, fell within ten kilometres of a road.\n\nThe collar is built to drop off on a date. In July it did, and sent its mortality tone, which means only that it has stopped moving. I hiked in alone, nine hours, and found it in the fireweed with the bolt blown clean and a few guard hairs still caught under the housing. I picked the hairs out and put them in my shirt pocket. The collar I carried down in both hands, every two hours of it.",
+    "note": "Genuine recorded run (n = 1, 2026-12-01) on Topic: \"A bear\". All 4 steps ran in separate fresh subagents; the web UI does not export intermediate subagent transcripts."
+  },
+  "layout": {
+    "premises": {
+      "x": 0,
+      "y": 40
+    },
+    "select": {
+      "x": 320,
+      "y": 40
+    },
+    "write": {
+      "x": 640,
+      "y": 40
+    },
+    "edit": {
+      "x": 960,
+      "y": 40
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "repair-pipeline",
+  "name": "Design–build–test",
+  "description": "Three engineers repair one reported bug in four passes, taken in the order A, B, C, B. Each pass sees the current app.py and check.py, and the notes and check output of the passes before. To change the source, give a complete replacement of app.py. To run a check, give a complete test script, check.py. Keep unrelated public behavior.",
+  "inputs": [
+    {
+      "id": "report",
+      "name": "Bug report and code",
+      "shared": false
+    }
+  ],
+  "outputName": "The repaired app.py.",
+  "outputStepId": "pass-4",
+  "steps": [
+    {
+      "id": "pass-1",
+      "kind": "single",
+      "name": "Design · Engineer A",
+      "inputs": [
+        "$input:report"
+      ],
+      "task": "Act as engineer A. Specify the intended behavior, compatibility requirements, and a check for the symptom. Forward the entire current app.py, check.py (if present), all previous handoff notes and check output, plus your handoff. Preserve the files verbatim when you leave them alone.",
+      "capabilities": [
+        "code-execution"
+      ],
+      "outputLabel": "Workspace after pass 1"
+    },
+    {
+      "id": "pass-2",
+      "kind": "single",
+      "name": "Build · Engineer B",
+      "inputs": [
+        "$input:report",
+        "pass-1"
+      ],
+      "task": "Act as engineer B. Implement a repair using the design and available evidence. Forward the entire current app.py, check.py (if present), all previous handoff notes and check output, plus your handoff. Preserve the files verbatim when you leave them alone.",
+      "capabilities": [
+        "code-execution"
+      ],
+      "outputLabel": "Workspace after pass 2"
+    },
+    {
+      "id": "pass-3",
+      "kind": "single",
+      "name": "Test · Engineer C",
+      "inputs": [
+        "$input:report",
+        "pass-2"
+      ],
+      "task": "Act as engineer C. Test the working implementation and describe any remaining failure or regression. Forward the entire current app.py, check.py (if present), all previous handoff notes and check output, plus your handoff. Preserve the files verbatim when you leave them alone.",
+      "capabilities": [
+        "code-execution"
+      ],
+      "outputLabel": "Workspace after pass 3"
+    },
+    {
+      "id": "pass-4",
+      "kind": "single",
+      "name": "Build · Engineer B",
+      "inputs": [
+        "$input:report",
+        "pass-3"
+      ],
+      "task": "Act as engineer B. Implement a repair using the design and available evidence. On the second pass, finalize the implementation and address the test feedback. Return the complete final app.py. There are no further passes.",
+      "capabilities": [
+        "code-execution"
+      ],
+      "outputLabel": "Final app.py"
+    }
+  ]
+}

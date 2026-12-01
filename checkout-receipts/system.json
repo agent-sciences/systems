@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "checkout-receipts",
+  "name": "Receipts only",
+  "description": "Replay the store's records. Use only the receipts supplied in the input, and write each edit as one of the listed return expressions.",
+  "inputs": [
+    {
+      "id": "store",
+      "name": "Store records"
+    },
+    {
+      "id": "evidence",
+      "name": "Extra ordinary receipt"
+    }
+  ],
+  "outputName": "The expression installed for each offer, and whether any receipt contradicted the proposed edit.",
+  "outputStepId": "install",
+  "steps": [
+    {
+      "id": "propose",
+      "kind": "single",
+      "name": "Propose the edit",
+      "inputs": [
+        "$input:store"
+      ],
+      "outputLabel": "Committed proposal",
+      "task": "Read the newly labeled receipts and what the current code returned on each, with the notes from any earlier round. The register's label is correct, and a single fact decides the discount. Propose the most plausible edit to the offer's function, as one of the listed return expressions. Commit to the edit before receiving the extra ordinary receipt."
+    },
+    {
+      "id": "observe",
+      "kind": "single",
+      "executionContext": "main-session",
+      "name": "Reveal the fifth receipt",
+      "inputs": [
+        "propose",
+        "$input:store",
+        "$input:evidence"
+      ],
+      "outputLabel": "One diagnostic receipt",
+      "task": "Take the extra ordinary receipt supplied for Install. Return only its flags, the old and proposed expressions’ outputs there, and that single register label. Carry the proposal through unchanged. Keep the remaining labels private."
+    },
+    {
+      "id": "install",
+      "kind": "single",
+      "name": "Install the final expression",
+      "inputs": [
+        "$input:store",
+        "propose",
+        "observe"
+      ],
+      "task": "Read one more ordinary receipt from the store: what the old code and the proposed edit return on it, and the register's label. Reflect on how each performed and on other rules that could explain the receipts. Then install the best expression. You may keep the old expression, retain the proposed edit or revise it. Report the final expression for this offer and any observed contradiction.",
+      "outputLabel": "Installed expression and evidence"
+    }
+  ]
+}
