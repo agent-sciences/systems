@@ -44,7 +44,7 @@ Register lookup table: [paste or attach register lookup table below]
 - **Output artifact:** `Committed proposal`
 
 ### Step 2 · Look up the chosen receipt *(Work alone)*
-- **How to run:** Run directly in the **main session** (do not delegate image/media generation to a nested subagent) so the result renders cleanly for the user.
+- **How to run:** Run directly in the **main session** using the listed inputs. Pass only the named output to downstream steps.
 - **Allowed inputs (pass only these):**
   - `Committed proposal` *(from Step 1 · Propose the edit)*
   - **Store records** *(system input)*
