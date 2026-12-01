@@ -2,104 +2,165 @@
   "schemaVersion": 3,
   "id": "create-an-image",
   "name": "Create an image",
-  "description": "Turns a concept into an image: explores three visual directions, picks the strongest, checks the brief, then generates the image.",
+  "description": "Turns a concept into an image by building a list of novel ideas. One agent writes 5 options. For 3 iterations, 3 options are sampled at random with code: from those 5 at first, then from the new options of the iteration before. One agent for each sampled option writes 5 counterfactual options, and a novelty agent adds to the list only the ideas that are very new. Then 3 ideas are sampled from the list and rendered, and one of the three images is picked at random with code as the final image.",
   "inputs": [
     {
       "id": "concept",
       "name": "Concept",
-      "sample": "A cozy lighthouse kept by a bear at dusk",
+      "sample": "A bear taking care of a lighthouse",
       "shared": false,
       "required": true
     }
   ],
-  "outputName": "Final image and art direction notes",
+  "outputName": "Final image, its idea and the novelty list",
   "outputStepId": "render",
   "steps": [
     {
-      "id": "directions",
-      "kind": "parallel",
-      "name": "Explore directions",
-      "members": 3,
-      "task": "Pitch one distinct visual composition for the concept: specify camera framing, lighting, color palette, focal detail, and mood.",
-      "roles": [
-        "Cinematic wide shot emphasizing atmosphere, scale, and dramatic light.",
-        "Storybook illustration emphasizing warm handcrafted texture and character detail.",
-        "Graphic editorial poster emphasizing bold silhouette, negative space, and color contrast."
-      ],
+      "id": "seed",
+      "name": "Write 5 options",
       "inputs": [
         "$input:concept"
       ],
-      "outputLabel": "3 visual pitches"
+      "outputLabel": "5 options",
+      "kind": "single",
+      "task": "Write 5 options for a picture of the concept: 5 different ideas, not 5 versions of one. Give each as two to four sentences that someone who has read only the concept would understand, saying what the picture shows, the moment, the viewpoint and the look, concrete enough to render as written and to check an image against. Label them `S1`–`S5`.",
+      "outputMode": "single"
     },
     {
-      "id": "brief",
-      "kind": "choose",
-      "name": "Write image brief",
-      "keepCount": 1,
-      "task": "Select the strongest visual direction for the concept and expand it into a crisp, concrete image-generation prompt (subject, setting, lighting, composition, style, and details to avoid). Drop the unselected directions.",
+      "id": "expand-1",
+      "name": "Counterfactuals, iteration 1",
       "inputs": [
         "$input:concept",
-        "directions"
+        "seed"
       ],
-      "outputLabel": "Image brief"
+      "outputLabel": "New options 1",
+      "capabilities": [
+        "code-execution"
+      ],
+      "kind": "map",
+      "task": "**Coordinator:** sample 3 options from the 5 options uniformly at random with code (for example Python’s `random.sample`), not by choosing and not by asking an agent. If you cannot run code, say so in the execution note. The 3 items are the 3 sampled options, one worker each. Give each worker the concept and its one option, and nothing else. When the workers have returned, label the 15 new options `1.1`–`1.15`, each with the label of the option it came from. **Worker:** write 5 counterfactual options from the option you were given. For each, name one thing that option takes for granted about the concept or the picture, suppose the opposite is true, and write the picture that follows. Overturn a different assumption each time. Put the overturned assumption on one line, then the new option as two to four sentences that someone who has read only the concept would understand, saying what the picture shows, the moment, the viewpoint and the look, concrete enough to render as written and to check an image against.",
+      "maxItems": 3,
+      "listInput": "seed"
     },
     {
-      "id": "brief-check",
-      "kind": "check",
-      "name": "Check image brief",
-      "strategy": "criteria",
-      "criterion": "Accept only if the brief is faithful to the concept, free of conflicting style cues, and visually specific; reject with exact ambiguities if cluttered.",
-      "evaluators": 1,
-      "retry": {
-        "targetStepId": "brief",
-        "maxRetries": 1,
-        "onExhausted": "Proceed with the clearest brief and note any remaining trade-off."
-      },
+      "id": "novelty-1",
+      "name": "Novelty list, iteration 1",
       "inputs": [
         "$input:concept",
-        "brief"
+        "seed",
+        "expand-1"
       ],
-      "outputLabel": "Checked brief"
+      "outputLabel": "Novelty list 1",
+      "kind": "single",
+      "task": "**Coordinator:** give the novelty agent the concept, the list so far (in this iteration, the 5 options from Step 1) and the 15 new options of this iteration with their labels. **Novelty agent:** you keep the novelty list for a search for pictures of the concept. Go through the 15 new options in order and add an option only if it is very new: its central idea, meaning what the picture is of and what makes it different, is one that nothing on the list has, including the options you have just added. A change of style, palette, framing, setting or detail to an idea already on the list is not very new, and neither is the same idea in other words. When in doubt, leave it out. Judge only whether an idea is new, not whether it is good. Return the whole updated list, each entry with its label and its full text unchanged, then one line for each option you left out, naming the entry it was too close to.",
+      "outputMode": "single"
+    },
+    {
+      "id": "expand-2",
+      "name": "Counterfactuals, iteration 2",
+      "inputs": [
+        "$input:concept",
+        "expand-1"
+      ],
+      "outputLabel": "New options 2",
+      "capabilities": [
+        "code-execution"
+      ],
+      "kind": "map",
+      "task": "**Coordinator:** sample 3 options from the 15 new options of iteration 1 uniformly at random with code (for example Python’s `random.sample`), not by choosing and not by asking an agent. If you cannot run code, say so in the execution note. The 3 items are the 3 sampled options, one worker each. Give each worker the concept and its one option, and nothing else. When the workers have returned, label the 15 new options `2.1`–`2.15`, each with the label of the option it came from. **Worker:** write 5 counterfactual options from the option you were given. For each, name one thing that option takes for granted about the concept or the picture, suppose the opposite is true, and write the picture that follows. Overturn a different assumption each time. Put the overturned assumption on one line, then the new option as two to four sentences that someone who has read only the concept would understand, saying what the picture shows, the moment, the viewpoint and the look, concrete enough to render as written and to check an image against.",
+      "maxItems": 3,
+      "listInput": "expand-1"
+    },
+    {
+      "id": "novelty-2",
+      "name": "Novelty list, iteration 2",
+      "inputs": [
+        "$input:concept",
+        "novelty-1",
+        "expand-2"
+      ],
+      "outputLabel": "Novelty list 2",
+      "kind": "single",
+      "task": "**Coordinator:** give the novelty agent the concept, the list so far (the novelty list from iteration 1) and the 15 new options of this iteration with their labels. **Novelty agent:** you keep the novelty list for a search for pictures of the concept. Go through the 15 new options in order and add an option only if it is very new: its central idea, meaning what the picture is of and what makes it different, is one that nothing on the list has, including the options you have just added. A change of style, palette, framing, setting or detail to an idea already on the list is not very new, and neither is the same idea in other words. When in doubt, leave it out. Judge only whether an idea is new, not whether it is good. Return the whole updated list, each entry with its label and its full text unchanged, then one line for each option you left out, naming the entry it was too close to.",
+      "outputMode": "single"
+    },
+    {
+      "id": "expand-3",
+      "name": "Counterfactuals, iteration 3",
+      "inputs": [
+        "$input:concept",
+        "expand-2"
+      ],
+      "outputLabel": "New options 3",
+      "capabilities": [
+        "code-execution"
+      ],
+      "kind": "map",
+      "task": "**Coordinator:** sample 3 options from the 15 new options of iteration 2 uniformly at random with code (for example Python’s `random.sample`), not by choosing and not by asking an agent. If you cannot run code, say so in the execution note. The 3 items are the 3 sampled options, one worker each. Give each worker the concept and its one option, and nothing else. When the workers have returned, label the 15 new options `3.1`–`3.15`, each with the label of the option it came from. **Worker:** write 5 counterfactual options from the option you were given. For each, name one thing that option takes for granted about the concept or the picture, suppose the opposite is true, and write the picture that follows. Overturn a different assumption each time. Put the overturned assumption on one line, then the new option as two to four sentences that someone who has read only the concept would understand, saying what the picture shows, the moment, the viewpoint and the look, concrete enough to render as written and to check an image against.",
+      "maxItems": 3,
+      "listInput": "expand-2"
+    },
+    {
+      "id": "novelty-3",
+      "name": "Novelty list, iteration 3",
+      "inputs": [
+        "$input:concept",
+        "novelty-2",
+        "expand-3"
+      ],
+      "outputLabel": "Final novelty list",
+      "kind": "single",
+      "task": "**Coordinator:** give the novelty agent the concept, the list so far (the novelty list from iteration 2) and the 15 new options of this iteration with their labels. **Novelty agent:** you keep the novelty list for a search for pictures of the concept. Go through the 15 new options in order and add an option only if it is very new: its central idea, meaning what the picture is of and what makes it different, is one that nothing on the list has, including the options you have just added. A change of style, palette, framing, setting or detail to an idea already on the list is not very new, and neither is the same idea in other words. When in doubt, leave it out. Judge only whether an idea is new, not whether it is good. Return the whole updated list, each entry with its label and its full text unchanged, then one line for each option you left out, naming the entry it was too close to.",
+      "outputMode": "single"
     },
     {
       "id": "render",
-      "kind": "single",
-      "name": "Generate image",
-      "outputMode": "single",
-      "task": "Generate the final image directly from the checked image brief using your image generation tool. Present the rendered image along with a 2-sentence summary of the chosen visual direction.",
+      "name": "Sample 3, render and pick one at random",
+      "inputs": [
+        "novelty-3"
+      ],
+      "outputLabel": "Final image",
       "capabilities": [
-        "image-generation"
+        "image-generation",
+        "code-execution"
       ],
       "executionContext": "main-session",
-      "inputs": [
-        "brief-check"
-      ],
-      "outputLabel": "Final image"
+      "kind": "single",
+      "task": "Sample 3 ideas from the final novelty list uniformly at random with code (for example Python’s `random.sample`), not by choosing and not by asking an agent. If you cannot run code, say so in the execution note. Generate one image for each sampled idea with your image generation tool, using the idea’s own words as the prompt and adding nothing. Show each image with its idea’s label and text. Generate each once: do not regenerate, retouch or re-prompt. Then pick one of the 3 images uniformly at random with code (for example `random.choice`), not by judging them: it is the final image. Show it again with its idea, and show the final novelty list with the 3 sampled ideas marked.",
+      "outputMode": "single"
     }
   ],
-  "exampleRun": {
-    "revision": "94a7ff74f4d3",
-    "model": "ChatGPT GPT-6.2 Astra Extra High",
-    "mode": "5 fresh subagents + main session (ChatGPT Work)",
-    "stats": "~2m 42s · 5 subagents + image · ACCEPT pass 1",
-    "output": "[Generated image \"The Evening Watch\" rendered inline in ChatGPT Work]\n\nThe Evening Watch\n\nAn open lighthouse window frames the bear keeper just as the wick catches, close enough to see the crooked stitches in its moss-green cuff. Watercolor washes carry the slate-blue sea into lilac dusk, while touches of amber gouache catch on the worn brass wheel and the keeper’s nose.",
-    "note": "Genuine recorded run (n = 1, 2026-12-01) in ChatGPT Work. 3 parallel pitch subagents, 1 selector subagent, and 1 outside check subagent (ACCEPT on pass 1), then main-session image render."
-  },
   "layout": {
-    "directions": {
+    "seed": {
       "x": 0,
       "y": 40
     },
-    "brief": {
+    "expand-1": {
       "x": 320,
       "y": 40
     },
-    "brief-check": {
+    "novelty-1": {
       "x": 640,
       "y": 40
     },
-    "render": {
+    "expand-2": {
+      "x": 640,
+      "y": 190
+    },
+    "novelty-2": {
       "x": 960,
+      "y": 40
+    },
+    "expand-3": {
+      "x": 960,
+      "y": 190
+    },
+    "novelty-3": {
+      "x": 1280,
+      "y": 40
+    },
+    "render": {
+      "x": 1600,
       "y": 40
     }
   }

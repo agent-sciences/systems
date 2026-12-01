@@ -27,9 +27,9 @@
     {
       "id": "create-an-image",
       "name": "Create an image",
-      "description": "Turns a concept into an image: explores three visual directions, picks the strongest, checks the brief, then generates the image.",
+      "description": "Turns a concept into an image by building a list of novel ideas. One agent writes 5 options. For 3 iterations, 3 options are sampled at random with code: from those 5 at first, then from the new options of the iteration before. One agent for each sampled option writes 5 counterfactual options, and a novelty agent adds to the list only the ideas that are very new. Then 3 ideas are sampled from the list and rendered, and one of the three images is picked at random with code as the final image.",
       "path": "create-an-image",
-      "revision": "94a7ff74f4d3"
+      "revision": "89737468070e"
     },
     {
       "id": "review-a-draft",
