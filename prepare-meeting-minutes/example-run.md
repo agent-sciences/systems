@@ -2,6 +2,7 @@
 
 > *Genuine recorded run (n = 1, 2026-12-01) on the sample clinic transcript. Step 1 ran 3 isolated subagents in parallel; Steps 2 and 3 ran in fresh subagents.*  
 > **Recorded run:** Claude Fable 5.2 High · 5 fresh subagents (claude.ai Auto) · ~1m 55s · 5 subagents · ACCEPT pass 1 · rev `6ba14d41e7a5`  
+> *Note: Recorded from an earlier version of this workflow (`6ba14d41e7a5`; current rev `d21eead77bde`).*  
 > [← Back to workflow README](./README.md)
 
 ## Example input

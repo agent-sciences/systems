@@ -22,7 +22,7 @@
       "name": "Prepare meeting minutes",
       "description": "Turns a meeting transcript into minutes: pulls out decisions, action items and open questions separately, drafts the minutes, then checks every item against the transcript.",
       "path": "prepare-meeting-minutes",
-      "revision": "6ba14d41e7a5"
+      "revision": "d21eead77bde"
     },
     {
       "id": "create-an-image",

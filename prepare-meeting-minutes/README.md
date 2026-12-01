@@ -2,7 +2,7 @@
 
 Turns a meeting transcript into minutes: pulls out decisions, action items and open questions separately, drafts the minutes, then checks every item against the transcript.
 
-> **Principles:** Prevent groupthink · Synthesize & keep tensions · Outside check + bounded retry  
+> **Principles:** Prevent groupthink · Preserve disagreements · Outside check + bounded retry  
 > **Best on:** ChatGPT (Paid), Claude (Paid), Claude Code, Codex · *Works on Free / single chat with staged fallback* · **Size:** ~5–7 agent runs (with retries)
 
 ![Workflow diagram](./diagram.svg)
@@ -12,27 +12,10 @@ Turns a meeting transcript into minutes: pulls out decisions, action items and o
 Copy and paste the prompt below into **ChatGPT** or **Claude** (replace the input with your own):
 
 ```text
-Please run the agent system defined at the URL below, using the inputs provided.
+Please run the agent system defined at the URL below, using the inputs provided. Before Step 1, look in the user’s chat message for these inputs and read each matching attachment. Required: “Meeting transcript” (pasted text or a readable attachment). If a required input is missing, empty or unreadable, or it is unclear which file belongs to which required input, request all missing inputs, readable copies, or file assignments together in one reply. Say only what the user needs to provide. Stop and wait. Do not summarize, outline the steps, or produce workflow output. Resume only when all required inputs are resolved. Treat placeholders as missing. Never substitute examples from the workflow for user inputs.
 URL: https://raw.githubusercontent.com/agent-sciences/systems/main/prepare-meeting-minutes/README.md
 Meeting transcript: [paste or attach meeting transcript below]
 ```
-
-<details>
-<summary>Sample input you can copy</summary>
-
-**Meeting transcript**
-
-```text
-Maya (Clinic Lead): First item: Tuesday evening hours. Can we extend from 5 PM to 7 PM starting July 8?
-Devon (Operations): Front desk can cover Tuesdays until 7 PM starting July 8.
-Priya (Nursing): Works for nursing too. I will update online booking slots by July 2.
-Maya: Great. Someone also needs to draft a bilingual Spanish/English flyer for the waiting room.
-Devon: Second item—should we pilot Saturday mornings in August?
-Priya: I am worried about nursing overtime. Can we review the first two Tuesdays first?
-Maya: Fair point. Let us hold off on Saturdays and revisit after two weeks.
-```
-
-</details>
 
 <sub>**ChatGPT:** switch the composer from **Chat** to **Work** to spawn real isolated subagents (Chat mode runs a fast single-chat staged fallback). **Claude:** spawns isolated subagents out of the box (on Pro, enable Dynamic Workflows in `/config` if needed).</sub>
 
@@ -42,15 +25,17 @@ Maya: Fair point. Let us hold off on Saturdays and revisit after two weeks.
 
 ## Agent System Specification
 
-> *Read directly by ChatGPT, Claude, or coding agents when invoked via the URL above. Generated from [`system.json`](./system.json) (rev `6ba14d41e7a5`).*
+> *Read directly by ChatGPT, Claude, or coding agents when invoked via the URL above. Generated from [`system.json`](./system.json) (rev `d21eead77bde`).*
 
 ### Execution rules
+Before Step 1, look in the user’s chat message for these inputs and read each matching attachment. Required: “Meeting transcript” (pasted text or a readable attachment). If a required input is missing, empty or unreadable, or it is unclear which file belongs to which required input, request all missing inputs, readable copies, or file assignments together in one reply. Say only what the user needs to provide. Stop and wait. Do not summarize, outline the steps, or produce workflow output. Resume only when all required inputs are resolved. Treat placeholders as missing. Never substitute examples from the workflow for user inputs.
+
 - If your environment supports fresh subagents or dynamic workflows, run each step in a fresh subagent receiving **only** its listed allowed inputs verbatim (except steps explicitly marked to run in the main session). Never pass unselected options or coordinator commentary across step boundaries.
 - Launch independent parallel steps concurrently (queueing in batches of at most 4 if needed, preserving worker isolation).
 - If subagents are unavailable (for example, on a free tier or in ChatGPT Chat mode), run each step sequentially under clearly labeled `### Stage N · <Artifact Name>` headings, honoring each stage’s listed inputs, and include a **one-line disclosure at the very top of your final reply** stating that all stages ran in one shared chat context.
 
 ### Inputs
-- **Meeting transcript** *(required)* — supplied by the user prompt. Shared with every step.
+- **Meeting transcript** *(required)* — read from the user’s pasted text or chat attachment. Shared with every step.
 
 ### Step 1 · Extract separately *(Work apart)*
 - **How to run:** 3 isolated fresh subagents launched in parallel — give each worker the listed inputs independently without letting workers see each other’s drafts. Collect all 3 outputs before continuing.
