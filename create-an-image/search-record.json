@@ -1,0 +1,996 @@
+{
+  "concept": "A bear taking care of a lighthouse",
+  "workflow_url": "https://raw.githubusercontent.com/agent-sciences/systems/668fb5c7a2cab55ad962449158a75541f64370cb/create-an-image/README.md",
+  "execution": {
+    "initial_option_agents": 1,
+    "counterfactual_agents_per_iteration": [
+      3,
+      3,
+      3
+    ],
+    "novelty_agents": 3,
+    "isolated_workers": true,
+    "sampling_and_rendering": "Main session. Python random.Random with a fresh 256-bit seed from secrets.randbits for each draw. Each sampled option was passed unchanged to the built-in image generator once.",
+    "selection_timing": "The final choice was drawn after all three original renders returned."
+  },
+  "numbered_options": [
+    {
+      "label": "S1",
+      "parent": null,
+      "text": "The last smudge. Inside the lantern room at dusk, a brown bear in a keeper’s apron polishes the last pane of the great glass lens. Seen from just behind the bear’s shoulder, the clean ribs of glass catch the first gold light, while one cloudy paw print waits beneath the raised cloth. Paint it in oils, with thick strokes for the fur and fine, sharp edges for the glass."
+    },
+    {
+      "label": "S2",
+      "parent": null,
+      "text": "A fresh red stripe. A black bear rides a painter’s cradle halfway down a white lighthouse, rolling a broad vermilion stripe around the tower. The view looks steeply down past its dangling hind paws to a turquoise sea, where the cradle casts a tiny shadow on the rocks. Give it the flat colors and bold shapes of a vintage seaside travel poster."
+    },
+    {
+      "label": "S3",
+      "parent": null,
+      "text": "After the freeze. From the dark stairwell of an Arctic lighthouse, we see a polar bear push open the lantern-room shutter it has just freed of ice. A wedge of pink dawn crosses the blue steps, catching the little pile of ice chips and the wooden mallet at the bear’s feet. Use translucent watercolor washes so the bear’s white fur nearly dissolves into the snow beyond the doorway."
+    },
+    {
+      "label": "S4",
+      "parent": null,
+      "text": "The midnight winding. A cutaway of a clockwork lighthouse shows a sun bear leaning its whole weight into a winding handle on the ground floor. A taut cable runs up through the spiral stairs to a rising brass weight, and the turning lantern at the top sends its beam across a black sea. Render the tower as a finely inked storybook engraving, with brass mechanisms picked out in gold."
+    },
+    {
+      "label": "S5",
+      "parent": null,
+      "text": "Keeping the light dry. In a handmade felt diorama, a small wool bear stands on a stool fitting an enamel mug over the leaky roof of a lighthouse built from a tea tin. Shoot from tabletop height at the instant a fat raindrop splashes off the upturned mug, with the lamp still glowing through a little window below. Keep the stitches, chipped enamel, and folded edges of the tin visible."
+    },
+    {
+      "label": "1.1",
+      "parent": "S3",
+      "assumption": "The keeper wants the light to reach farther. Suppose part of the shore needs darkness.",
+      "text": "From sand level on a moonlit turtle beach, we see a bear on the lighthouse gallery swing a curved black screen over the landward half of the lantern. Its shadow has just reached a clutch of hatchlings, which are crawling toward the silver surf, while a clear yellow beam still reaches a fishing boat offshore. Render it as a midnight-blue screen print with small, sharp shapes for the turtles’ flippers."
+    },
+    {
+      "label": "1.2",
+      "parent": "S3",
+      "assumption": "The lighthouse is big enough for the bear to walk inside. Suppose it fits between two paws.",
+      "text": "A brown bear steadies a teacup-sized lighthouse on a harbor wall and lowers a new wick into its open brass lantern with tweezers. From the deck of a mouse’s walnut-shell ferry, the tower fills the foreground and one enormous brown eye peers through the lantern glass to check the fit. Use a shallow-focus photograph of a handmade miniature, with salt crust on the masonry and stray fur caught on the rough stone."
+    },
+    {
+      "label": "1.3",
+      "parent": "S3",
+      "assumption": "One keeper can handle the work alone. Suppose it takes a crew.",
+      "text": "Four black bears are rehanging the fog bell in a lighthouse arch. Seen from the courtyard below, two haul on the same rope, a third steadies the swinging bronze rim with both paws, and the fourth leans across the crossbeam to slip the pin into place. Make it a two-color woodcut, with the one pale rope easy to follow against the dark bears and brickwork."
+    },
+    {
+      "label": "1.4",
+      "parent": "S3",
+      "assumption": "The lighthouse stays where it was built. Suppose tending it means moving it when the channel shifts.",
+      "text": "At low tide a grizzly in a broad harness tows a squat striped lighthouse on runners across a sandbank. Look straight down as the bear stops at the edge of the new green channel, with two long parallel grooves leading back to the dry, winding bed of the old one. Paint the scene in flat gouache, with red bands on the tower and tiny scalloped ridges in the tan sand."
+    },
+    {
+      "label": "1.5",
+      "parent": "S3",
+      "assumption": "The lantern is a piece of machinery. Suppose the light is a living creature in the bear’s care.",
+      "text": "A keeper bear sits cross-legged on a lighthouse gallery at dusk, offering a saucer of nectar to a luminous moth as broad as its lap. Seen from just outside the railing, the moth is stepping from the bear’s wrist onto a perch inside the open lantern, where the great ringed lens catches the green glow of its wings. Draw it in colored pencil on black paper, picking out the bear’s claws, the moth’s feathered antennae and the distant whitecaps in narrow strokes of light."
+    },
+    {
+      "label": "1.6",
+      "parent": "S5",
+      "assumption": "The keeper’s job is to keep the lamp lit. Suppose the right thing to do is put it out.",
+      "text": "At sunrise, a brown bear in a keeper’s waistcoat lowers a brass snuffer over the wick of a lighthouse lamp. Look across the burner at the last crescent of flame beneath the snuffer, with the sun already clear of the sea through the opposite window. Use transparent watercolor washes for the dawn and a fine sepia line for the bear’s paw and the hardware."
+    },
+    {
+      "label": "1.7",
+      "parent": "S5",
+      "assumption": "The lighthouse stays in one place. Suppose the bear has to move it.",
+      "text": "A squat striped lighthouse rides on runners across sea ice. A polar bear leans into its leather harness just as the runners crest a ridge and the lantern’s glow tips across the snow. From beside the near runner, show the scraped track stretching back to the horizon in a two-color woodcut of midnight blue and amber."
+    },
+    {
+      "label": "1.8",
+      "parent": "S5",
+      "assumption": "Rainwater threatens the lighthouse. Suppose the keeper needs it.",
+      "text": "A bear on a lighthouse gallery swings a copper downspout over a bucket of salt-crusted lantern panes as the first rain in weeks pours off the roof. Look straight down from the eaves at the instant the water hits the top pane and washes a clear stripe through the white crust, revealing the bear’s paw holding it below. Paint the wet slate, tarnished copper and glass in close, sharp gouache detail."
+    },
+    {
+      "label": "1.9",
+      "parent": "S5",
+      "assumption": "The bear can fit inside the lighthouse. Suppose even its smallest claw barely fits through the door.",
+      "text": "A giant black bear lies belly-down on a tidal flat, one eye level with the little stone lighthouse it tends. Seen from inside the open doorway, the tip of its claw gently pushes a new oil drum over the sill, while the bear’s eye fills the fanlight overhead. Render it in soft graphite, with hard white highlights on the drum’s freshly painted rim."
+    },
+    {
+      "label": "1.10",
+      "parent": "S5",
+      "assumption": "We watch the repair from outside. Suppose we watch from inside the lighthouse lens itself.",
+      "text": "From the position of the unlit bulb, look outward through the concentric glass rings of a lighthouse lens as its bear keeper wipes soot from the outside. Catch the paw halfway across, its yellow cloth split into bright arcs by the prisms while one round central pane reveals the bear’s intent eye. Give it the deep blacks and hard sidelight of a studio photograph."
+    },
+    {
+      "label": "1.11",
+      "parent": "S1",
+      "assumption": "The lighthouse stays put while the bear looks after it. Suppose the bear has to move it.",
+      "text": "At low tide, a brown bear leans its weight into a capstan, hauling a small timber lighthouse inland on rails. One wheel has just crossed from the crumbling lip of the bluff onto solid ground. Show the scene broadside in a two-color woodcut, with the black cable drawn taut across the white gap between bear and tower."
+    },
+    {
+      "label": "1.12",
+      "parent": "S1",
+      "assumption": "The keeper fits inside the lighthouse. Suppose the whole tower fits between the bear’s paws.",
+      "text": "Beside a woodland stream, a bear steadies a lighthouse the height of a milk bottle and lowers a tiny red roof over its glowing lamp. At water level, the viewer shares a walnut-shell ferry with a mouse whose raised oar frames the lamp on the bank. Use fine colored pencil on cream paper, picking out the brass hinge, the shell’s ridges and the huge claw poised above them."
+    },
+    {
+      "label": "1.13",
+      "parent": "S1",
+      "assumption": "The part of the lighthouse that matters tonight is the light. Suppose ships need to hear it.",
+      "text": "Fog has erased the shore except for a wedge of masonry and the bell gallery projecting from the lighthouse wall. Look straight up from a passing dinghy as a bear hauls the rope and the clapper meets the lip of the bronze bell. Make it a charcoal drawing on gray paper, with rubbed-out fog swallowing the tower above and the dinghy’s wet gunwale cutting across the bottom corner."
+    },
+    {
+      "label": "1.14",
+      "parent": "S1",
+      "assumption": "One experienced keeper can do the job alone. Suppose the lighthouse depends on a whole crew.",
+      "text": "A cutaway of a lighthouse reveals four bears passing red buckets up its spiral stair to fill the lamp’s oil tank. Freeze the relay just as the smallest keeper at the top takes a bucket in both paws and the oldest, one landing below, lets go. Draw the tower straight on in ink and flat gouache, with pale stone, deep blue uniforms and the four red buckets easy to follow from cellar to lantern."
+    },
+    {
+      "label": "1.15",
+      "parent": "S1",
+      "assumption": "We catch the bear doing the work. Suppose we arrive just after the keeper has gone to bed.",
+      "text": "From the lantern-room doorway, look down a short wooden passage at a bear asleep on a bunk, one enormous foot sticking out from under the quilt. In the near foreground a newly mended shutter latch holds fast against a gust, its bright screw heads beside an open tin and a curl of fresh pine. Make a quiet watercolor with a crisp, sunlit latch and a single soft brown wash for the sleeping keeper at the far end."
+    },
+    {
+      "label": "2.1",
+      "parent": "1.13",
+      "assumption": "The bear has to make the bell ring. Suppose its job this morning is to stop the ringing.",
+      "text": "On the lighthouse gallery, a bear slips a thick felt sleeve over the clapper just as it swings back from the bronze lip. From inside the bell, look past the bear’s paw to a clear blue harbor and the last wisps of fog lifting off the roofs. Paint the scene in gouache, with a dark green arc of bronze around the sunlit opening and tufts of red felt caught on the bear’s claws."
+    },
+    {
+      "label": "2.2",
+      "parent": "1.13",
+      "assumption": "The lighthouse stands still while boats pass it. Suppose the bear takes the lighthouse out to meet them.",
+      "text": "A bear leans into a long sculling oar at the stern of a barge carrying a squat red lighthouse. The barge has just cleared the breakwater; ahead, three fishing boats wait at the edge of a fog bank, and the lighthouse beam already touches the nearest sail. Look down from the breakwater in a blue-and-rust woodcut, with white curls marking the sweep of the oar through the ink-dark water."
+    },
+    {
+      "label": "2.3",
+      "parent": "1.13",
+      "assumption": "The fog signal is already built. Suppose the bear is making it for the first time.",
+      "text": "In the stone workshop at the foot of the lighthouse, a bear taps the last piece of clay mold from a newly cast bell, uncovering a raised band of scallop shells around its rim. Look across the workbench at paw height, with the empty bell bracket visible through the open door against the sea. Render it in warm egg tempera, picking out the clay crumbs and the narrow glint along the first exposed shell."
+    },
+    {
+      "label": "2.4",
+      "parent": "1.13",
+      "assumption": "The ship is below the lighthouse gallery. Suppose it passes overhead.",
+      "text": "Look down from the open mail hatch of an airship as it glides over a sea of cloud. A lighthouse lantern breaks the surface directly below, and a bear on its roof has just finished brushing snow off a crimson arrow that points the pilot toward the harbor; bristles still trail across the arrowhead. Give the picture the flat color and crisp edges of a screen print, with the hatch rim and a dangling mailbag framing the round roof."
+    },
+    {
+      "label": "2.5",
+      "parent": "1.13",
+      "assumption": "We catch the keeper at work. Suppose we arrive just after the bear has gone.",
+      "text": "From the doorway of the lighthouse lantern room, follow a trail of wet bear pawprints from a freshly polished lens down the spiral stairs. A pail still rocks on its base, and the first sweep of the lamp catches a single long brown guard hair snagged on the polishing cloth. Make it a quiet cyanotype-blue interior with the lamplight and the wet edges of the prints picked out in white pencil."
+    },
+    {
+      "label": "2.6",
+      "parent": "1.3",
+      "assumption": "The bears take care of the bell by hanging it up. Suppose their job is to take it down.",
+      "text": "On the last day before winter, a polar bear catches the lighthouse bell in a straw-lined sled as the other keepers pay out the rope from the arch. Look straight along the runners at the instant the bronze lip crushes the first stalks of straw, with the empty iron hook dangling overhead. Use pencil on blue paper with white chalk for the snow banked against the courtyard doors."
+    },
+    {
+      "label": "2.7",
+      "parent": "1.3",
+      "assumption": "The lighthouse needs its keeper to make a sound. Suppose it needs the keeper to listen.",
+      "text": "In the lantern room, a brown bear presses one ear to the floor while the beam turns overhead. In a cutaway of the floor beneath that ear, one tooth of the great brass drive wheel has broken loose and is dropping onto the boards. Draw a close side view in the fine ink lines and thin amber washes of an old machinery manual."
+    },
+    {
+      "label": "2.8",
+      "parent": "1.3",
+      "assumption": "Every keeper can reach the job. Suppose a keeper is too small.",
+      "text": "A bear cub inside a lighthouse stands on the top step of a stool, stretching a wet paintbrush toward the last bare patch on the red door. The brush falls one bristle short, and its single red drip lands on the cub's upturned nose. Frame the cub and the whole tall door square-on in a softly lit photograph of a hand-built felt and painted-wood miniature."
+    },
+    {
+      "label": "2.9",
+      "parent": "1.3",
+      "assumption": "The lighthouse stands still while the bears work. Suppose the keeper has to chase it.",
+      "text": "A little lighthouse on six long heron legs strides through the shallows while its bear keeper pursues it in a rowboat. Seen broadside at water level, the bear hooks the trailing boarding ladder with one oar just as the tower lifts a foot to step over the breakwater. Paint the scene in loose gray-green gouache, with a sharp vermilion stripe around the tower."
+    },
+    {
+      "label": "2.10",
+      "parent": "1.3",
+      "assumption": "We see the bears themselves doing the work. Suppose we catch them only through the traces they leave.",
+      "text": "Look across a snowy courtyard from the top of the sea wall toward the foot of a white lighthouse. Three sets of broad bear tracks converge at an open pot of green paint, and one trail of green pawprints leads away from the freshly painted lighthouse door, its bottom panel still marked with a shaggy hip print. Render it as a spare screen print in white, forest green and slate, the last pawprint cut off by the bottom of the frame."
+    },
+    {
+      "label": "2.11",
+      "parent": "1.2",
+      "assumption": "The lighthouse stays put. Suppose its keeper has to move it every time the channel shifts.",
+      "text": "At low tide, a brown bear leans into a harness and drags a lit, red-roofed lighthouse on broad wooden runners across a sandbar. Look down from the cliff as the runners carve a curve toward the new channel, leaving the old channel and a stranded buoy behind. Make it a three-color linocut with long gouge marks in the wet sand."
+    },
+    {
+      "label": "2.12",
+      "parent": "1.2",
+      "assumption": "The bear wants the lantern to shine. Suppose good care means making it dark tonight.",
+      "text": "A black bear slides a curved brass shutter around the landward half of a lighthouse lantern as sea turtle hatchlings break out of the sand below. From the lip of the nest, see the last gold slit close above the bear’s paw while a pale strip of moonlit surf stretches ahead of the hatchlings. Use dark indigo gouache on sandy paper, with a single stroke of gold leaf for the slit."
+    },
+    {
+      "label": "2.13",
+      "parent": "1.2",
+      "assumption": "The keeper is flesh and blood. Suppose the bear is part of the lighthouse mechanism.",
+      "text": "Inside a lighthouse lantern room, a cast-iron bear rides a toothed rail around the lens, one forepaw pressing a felt pad to the glass. Catch it halfway through a sweep, with the harbor coming into focus through the clean arc and still hazy through the salt on either side. Look out through the lens from beside the bulb in a hand-tinted technical engraving, close enough to see the pivot pin in the bear’s shoulder."
+    },
+    {
+      "label": "2.14",
+      "parent": "1.2",
+      "assumption": "The lighthouse was built. Suppose it grew on the headland.",
+      "text": "A great hollow pear tree serves as a lighthouse, with a round iron balcony girdling its trunk and a lamp shining through an opening high in the wood. On the balcony a brown bear bends a leafy shoot away from the opening and ties it to the rail, letting a wedge of light reach a little fishing boat below. Look up from the boat in a woodcut washed with pear green and amber, with one ripe pear hanging beside the lantern."
+    },
+    {
+      "label": "2.15",
+      "parent": "1.2",
+      "assumption": "A single instant shows the work. Suppose the picture must show what a whole winter asks of the keeper.",
+      "text": "Make a four-panel strip of the same white lighthouse and the same grizzly, seen from one spot across a cove. At first frost the bear paints the iron door, in deep snow it digs out the steps, during a gale it holds a loose shutter against the wall, and at the thaw it hangs the repaired shutter back on its hinges. Keep the horizon level across all four ink-and-watercolor panels so the red shutter and the rising and falling snowline carry the eye along."
+    },
+    {
+      "label": "3.1",
+      "parent": "2.13",
+      "assumption": "The bear must travel around the lens to clean it. Suppose the lens comes to the bear.",
+      "text": "A porcelain bear sits bolted to a narrow shelf in a lighthouse lantern room, both forepaws gripping a squeegee. Look straight down as the great circular lens turns past its nose, pushing a tiny wave of soapy water along the blade. Render it in blue-and-white transferware style, with one yellow spot for the lamp at the center."
+    },
+    {
+      "label": "3.2",
+      "parent": "2.13",
+      "assumption": "The bear keeps the glass clear. Suppose its job calls for covering the glass.",
+      "text": "At dusk a polar bear pulls a curved brass shutter across the landward half of a lighthouse lantern, shielding a beach where turtle hatchlings are emerging. From just above the sand, see the last bright slit over the bear’s paw wink down to a thread while a broad beam still reaches out over the water. Make it a dark gouache painting in which the hatchlings leave tiny paired tracks toward the pale surf."
+    },
+    {
+      "label": "3.3",
+      "parent": "2.13",
+      "assumption": "The glass is the part that needs care. Suppose the problem lies deep below the lantern.",
+      "text": "In the flooded base of a stone lighthouse, a brown bear bends over a cracked joint and drives an oak wedge into it with a wooden mallet. Catch the instant the streaming leak splits into two small jets around the wedge. Look up from water level, with the spiral stairs curling away behind its head, in a charcoal drawing lifted with white chalk for the flying drops."
+    },
+    {
+      "label": "3.4",
+      "parent": "2.13",
+      "assumption": "The bear works on a lighthouse large enough to contain it. Suppose the whole tower fits in its paw.",
+      "text": "A grizzly braces a working miniature lighthouse on one open paw and uses a watchmaker’s tweezers to lower a new bulb through its hinged copper roof. From the level of its claws, catch the first amber spark illuminating the tiny keeper’s balcony and a single whisker beside it. Use a shallow-focus studio photograph with a dark green felt workmat and a blurred row of spare bulbs."
+    },
+    {
+      "label": "3.5",
+      "parent": "2.13",
+      "assumption": "The keeper has to touch the tower to care for it. Suppose the bear can do the job from across the channel.",
+      "text": "At a signal-light test, a black bear on a rocky headland watches the distant lighthouse through a brass telescope, one paw poised over a chart of numbered sightlines. We look over its shoulder just as the beam crosses the eyepiece and the bear pencils a tick beside the third line. Make a spare two-color screenprint, midnight blue for the bear, rocks and water, and apricot for the chart and the long wedge of light."
+    },
+    {
+      "label": "3.6",
+      "parent": "2.1",
+      "assumption": "The bell has a clapper inside it. Suppose a hammer strikes it from the outside.",
+      "text": "On a lighthouse gallery a brown bear catches the wooden tail of a clockwork hammer and drops a brass pin through it. Seen side-on at railing height, the iron head hangs a finger's width from a bright worn spot on the bell, whose empty mouth tilts toward us. Use a hand-colored engraving, with fine black hatching on the mechanism and lemon-yellow morning light in the gap."
+    },
+    {
+      "label": "3.7",
+      "parent": "2.1",
+      "assumption": "Silencing the bell means making the whole harbor quiet. Suppose only one small room needs quiet.",
+      "text": "A lighthouse keeper bear eases the inner sash shut beside a sleeping cub, just as the fog bell on the gallery takes another blow. Look from the cub's pillow through the two panes of glass, where the keeper's face appears twice and the clapper meets the rim beyond. Work in soft pastel, with warm apricot on the cub's ear and cold gray morning light outside."
+    },
+    {
+      "label": "3.8",
+      "parent": "2.1",
+      "assumption": "The bear can enclose the clapper in one paw. Suppose the clapper is bigger than the bear.",
+      "text": "A thumb-sized bear tends the bell of a full-sized lighthouse, working from a matchbox slung beneath its rim. As the enormous iron clapper starts its return swing, the keeper hauls on a spool of red thread to raise a square of quilt batting between the iron and the bronze. Look along the rim at matchbox level in a sharply focused miniature photograph, with individual batting fibers as thick as the bear's whiskers."
+    },
+    {
+      "label": "3.9",
+      "parent": "2.1",
+      "assumption": "The lighthouse bell sounds through the air. Suppose it is a submarine bell that sounds through seawater.",
+      "text": "Below the lighthouse landing, a bear in a copper diving helmet kneels on a submerged bell frame and pushes a locking fork around the striker shaft as it comes to rest. Look up from the kelp bed, past the fork and the bear's weighted boots, to the tower wavering on the other side of the surface. Make it a three-color woodcut in bottle green, cream and rust, with a trail of cream bubbles climbing past the bell."
+    },
+    {
+      "label": "3.10",
+      "parent": "2.1",
+      "assumption": "The lighthouse stays in one place while the boats move. Suppose the lighthouse itself is under tow.",
+      "text": "A tug hauls a little timber lighthouse on a square pontoon, and its bear keeper lashes the gallery bell's clapper to the rail before the pontoon meets the tug's wake. Look down from the tug's stern as the keeper pulls the knot tight, with the towline running diagonally across the water to the striped tower and white spray just reaching its low deck. Paint it in broad strokes of marine blue and chalk white, with a single vermilion stripe around the tower."
+    },
+    {
+      "label": "3.11",
+      "parent": "2.15",
+      "assumption": "The grizzly has to stay awake all winter to keep the lighthouse running.",
+      "text": "Cut the white lighthouse open from lantern to bedrock on a night of driving snow. A little wind wheel outside the gallery turns a shaft geared to the lamp reflector, and the beam sweeps the black cove. At the foot of the shaft the grizzly sleeps on a mattress of shavings, its big spanner hung on a peg within reach. Draw the machinery in fine copper-colored lines over a deep blue woodcut."
+    },
+    {
+      "label": "3.12",
+      "parent": "2.15",
+      "assumption": "The lighthouse stays on the same patch of ground.",
+      "text": "The river has cut a new mouth through the shingle, and at low tide a grizzly is moving its squat wooden lighthouse to mark the new channel. Seen broadside from the mudflats, the bear leans into the bars of a capstan, its rope pulled taut to the runners under the whole red-roofed tower. Two parallel furrows lead back to the old channel in a long, low panorama of brown ink and pale washes."
+    },
+    {
+      "label": "3.13",
+      "parent": "2.15",
+      "assumption": "We watch the keeper from outside the lighthouse.",
+      "text": "Look out through the bull’s-eye of the lighthouse lens just as a grizzly is polishing its outer face. The circle the rag has cleared frames one amber eye peering in to check the work, while the ridges around it repeat slivers of the bear’s cheek and the sunset over the sea. Render the glass in hard-edged gouache and leave tiny beads of cleaning water along the bottom of the clear circle."
+    },
+    {
+      "label": "3.14",
+      "parent": "2.15",
+      "assumption": "Winter weather causes the damage the bear has to put right.",
+      "text": "Look straight down the spiral stairs of a lighthouse on a dry, still afternoon. A trail of red hind-paw prints winds up from an overturned paint tray to the landing where the grizzly has finally turned around and seen what it did. It sits with one pink-soled foot in the air, scrubbing the nearest print with a soaked rag. Use a two-color linocut, with scarlet ink for the paint and charcoal for the bear, stairs and rail."
+    },
+    {
+      "label": "3.15",
+      "parent": "2.15",
+      "assumption": "It takes a whole season of separate jobs to show the keeper’s care.",
+      "text": "Four narrow pencil drawings catch half a second beside the unlit lighthouse lamp, with the sea visible through the lantern-room glazing. From the same close side view, a tall glass chimney slips off its brass seat, tips beyond the edge, drops, then lands upright in the grizzly’s cupped paws. Give the glass just two white highlights so the eye can follow it all the way down against the bear’s dark apron."
+    }
+  ],
+  "novelty_iterations": [
+    {
+      "iteration": 1,
+      "decisions": [
+        {
+          "label": "1.1",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper shields hatchlings from the landward light while preserving the seaward signal."
+        },
+        {
+          "label": "1.2",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The bear services a mouse ferry’s tiny lighthouse with tweezers, making the difference in scale central to the task."
+        },
+        {
+          "label": "1.3",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "A crew of bears hoists, steadies and pins a suspended fog bell into its arch."
+        },
+        {
+          "label": "1.4",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper tows the whole lighthouse to mark a channel that has changed course."
+        },
+        {
+          "label": "1.5",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The lighthouse relies on a living moth for its light, and the keeper feeds it."
+        },
+        {
+          "label": "1.6",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper extinguishes the lamp at sunrise, with the last flame visible under the snuffer."
+        },
+        {
+          "label": "1.7",
+          "decision": "omit",
+          "too_close_to": "1.4",
+          "reason": "The bear again hauls a lighthouse on runners. Sea ice changes the terrain."
+        },
+        {
+          "label": "1.8",
+          "decision": "omit",
+          "too_close_to": "S1",
+          "reason": "The central action is still clearing grime from the lighthouse glass. Rainwater changes the cleaning method."
+        },
+        {
+          "label": "1.9",
+          "decision": "omit",
+          "too_close_to": "1.2",
+          "reason": "The same enormous keeper tends a tiny working lighthouse, with a single eye looming beside it."
+        },
+        {
+          "label": "1.10",
+          "decision": "omit",
+          "too_close_to": "S1",
+          "reason": "The keeper wipes the lens again, this time seen through the glass."
+        },
+        {
+          "label": "1.11",
+          "decision": "omit",
+          "too_close_to": "1.4",
+          "reason": "The bear again moves the entire lighthouse to a safer or more useful location. A capstan and rails change the means."
+        },
+        {
+          "label": "1.12",
+          "decision": "omit",
+          "too_close_to": "1.2",
+          "reason": "The tiny lighthouse held in the bear’s paws and the mouse’s walnut-shell ferry repeat the same scale relationship."
+        },
+        {
+          "label": "1.13",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "A keeper rings the bell to guide a boat through fog. The earlier bell crew was installing it."
+        },
+        {
+          "label": "1.14",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The oil-bucket relay makes the bears themselves a supply line up the tower, a different action from hoisting a bell together."
+        },
+        {
+          "label": "1.15",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The sleeping keeper and the latch holding in a gust show the result of a finished repair."
+        }
+      ],
+      "list_after": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.13",
+        "1.14",
+        "1.15"
+      ]
+    },
+    {
+      "iteration": 2,
+      "decisions": [
+        {
+          "label": "2.1",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper deliberately muffles the clapper as the fog lifts. The felt sleeve makes the end of the signal visible."
+        },
+        {
+          "label": "2.2",
+          "decision": "omit",
+          "too_close_to": "1.4",
+          "reason": "Both pictures center on a bear moving a complete lighthouse to where boats need its guidance. The barge changes the means of transport."
+        },
+        {
+          "label": "2.3",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper is a bell founder breaking the mold from a new casting. No earlier picture shows the making of the bell."
+        },
+        {
+          "label": "2.4",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The cleared arrow on the roof turns the lighthouse into a navigation marker that can be read by an airship overhead."
+        },
+        {
+          "label": "2.5",
+          "decision": "omit",
+          "too_close_to": "S1",
+          "reason": "The polished lens, polishing cloth and traces of the bear tell the same lens-cleaning story after the keeper has stepped away."
+        },
+        {
+          "label": "2.6",
+          "decision": "omit",
+          "too_close_to": "1.3",
+          "reason": "The same group handles the suspended bell at its mounting point, this time lowering it for storage."
+        },
+        {
+          "label": "2.7",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper listens through the floor to diagnose a mechanical fault, and the cutaway reveals what it hears."
+        },
+        {
+          "label": "2.8",
+          "decision": "omit",
+          "too_close_to": "S2",
+          "reason": "The cub and tall door give the familiar job of painting the lighthouse a different scale and a small mishap."
+        },
+        {
+          "label": "2.9",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The lighthouse walks under its own power, forcing its keeper to chase it and catch the ladder."
+        },
+        {
+          "label": "2.10",
+          "decision": "omit",
+          "too_close_to": "S2",
+          "reason": "The paint tracks and hip print let the viewer reconstruct the same job of repainting the lighthouse."
+        },
+        {
+          "label": "2.11",
+          "decision": "omit",
+          "too_close_to": "1.4",
+          "reason": "Both depict a harnessed bear dragging a lighthouse on runners over a sandbar to follow a shifted channel."
+        },
+        {
+          "label": "2.12",
+          "decision": "omit",
+          "too_close_to": "1.1",
+          "reason": "Both show the bear shielding turtle hatchlings from the landward half of the lantern beam."
+        },
+        {
+          "label": "2.13",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The bear itself is an automatic lens wiper, with an iron body and a rail that carries it around the glass."
+        },
+        {
+          "label": "2.14",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The lighthouse is a living fruit tree, and the keeper trains its new growth to preserve the beam."
+        },
+        {
+          "label": "2.15",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The changing snowline and recurring shutter turn several tasks into a winter-long account of one keeper and tower."
+        }
+      ],
+      "list_after": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.13",
+        "1.14",
+        "1.15",
+        "2.1",
+        "2.3",
+        "2.4",
+        "2.7",
+        "2.9",
+        "2.13",
+        "2.14",
+        "2.15"
+      ]
+    },
+    {
+      "iteration": 3,
+      "decisions": [
+        {
+          "label": "3.1",
+          "decision": "omit",
+          "too_close_to": "2.13",
+          "reason": "The mechanical bear still wipes the lens as the two move past each other."
+        },
+        {
+          "label": "3.2",
+          "decision": "omit",
+          "too_close_to": "1.1",
+          "reason": "Both keep the landward beam off turtle hatchlings while preserving the seaward light."
+        },
+        {
+          "label": "3.3",
+          "decision": "omit",
+          "too_close_to": "S5",
+          "reason": "The keeper again stops water entering the lighthouse through a leak, this time with a wedge in the base."
+        },
+        {
+          "label": "3.4",
+          "decision": "omit",
+          "too_close_to": "1.2",
+          "reason": "Both show a huge bear using tweezers to replace the light source in a miniature tower."
+        },
+        {
+          "label": "3.5",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper tests the beam from a distant sightline and records the result."
+        },
+        {
+          "label": "3.6",
+          "decision": "omit",
+          "too_close_to": "2.1",
+          "reason": "Pinning the external hammer is another way for the bear to silence the gallery bell."
+        },
+        {
+          "label": "3.7",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper lets the fog bell keep ringing while shielding a sleeping cub from the sound."
+        },
+        {
+          "label": "3.8",
+          "decision": "omit",
+          "too_close_to": "2.1",
+          "reason": "The bear again puts padding between clapper and bell to mute the blow."
+        },
+        {
+          "label": "3.9",
+          "decision": "omit",
+          "too_close_to": "2.1",
+          "reason": "The keeper immobilizes a bell striker to silence it, with the operation moved underwater."
+        },
+        {
+          "label": "3.10",
+          "decision": "omit",
+          "too_close_to": "2.1",
+          "reason": "The keeper again secures the clapper to prevent the bell from ringing, this time during a tow."
+        },
+        {
+          "label": "3.11",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "A wind-driven reflector keeps the beam sweeping through the snow while its keeper sleeps."
+        },
+        {
+          "label": "3.12",
+          "decision": "omit",
+          "too_close_to": "1.4",
+          "reason": "Both move an entire lighthouse on runners to mark a newly shifted channel."
+        },
+        {
+          "label": "3.13",
+          "decision": "omit",
+          "too_close_to": "S1",
+          "reason": "The bear again polishes the lens and checks the newly cleared glass."
+        },
+        {
+          "label": "3.14",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The bear discovers a trail of paint it tracked up the stairs and starts erasing its own prints."
+        },
+        {
+          "label": "3.15",
+          "decision": "add",
+          "too_close_to": null,
+          "reason": "The keeper catches a falling lamp chimney, with successive frames tracing the split-second rescue."
+        }
+      ],
+      "list_after": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.13",
+        "1.14",
+        "1.15",
+        "2.1",
+        "2.3",
+        "2.4",
+        "2.7",
+        "2.9",
+        "2.13",
+        "2.14",
+        "2.15",
+        "3.5",
+        "3.7",
+        "3.11",
+        "3.14",
+        "3.15"
+      ]
+    }
+  ],
+  "final_novelty_list": [
+    {
+      "label": "S1",
+      "text": "The last smudge. Inside the lantern room at dusk, a brown bear in a keeper’s apron polishes the last pane of the great glass lens. Seen from just behind the bear’s shoulder, the clean ribs of glass catch the first gold light, while one cloudy paw print waits beneath the raised cloth. Paint it in oils, with thick strokes for the fur and fine, sharp edges for the glass.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "S2",
+      "text": "A fresh red stripe. A black bear rides a painter’s cradle halfway down a white lighthouse, rolling a broad vermilion stripe around the tower. The view looks steeply down past its dangling hind paws to a turquoise sea, where the cradle casts a tiny shadow on the rocks. Give it the flat colors and bold shapes of a vintage seaside travel poster.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "S3",
+      "text": "After the freeze. From the dark stairwell of an Arctic lighthouse, we see a polar bear push open the lantern-room shutter it has just freed of ice. A wedge of pink dawn crosses the blue steps, catching the little pile of ice chips and the wooden mallet at the bear’s feet. Use translucent watercolor washes so the bear’s white fur nearly dissolves into the snow beyond the doorway.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "S4",
+      "text": "The midnight winding. A cutaway of a clockwork lighthouse shows a sun bear leaning its whole weight into a winding handle on the ground floor. A taut cable runs up through the spiral stairs to a rising brass weight, and the turning lantern at the top sends its beam across a black sea. Render the tower as a finely inked storybook engraving, with brass mechanisms picked out in gold.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "S5",
+      "text": "Keeping the light dry. In a handmade felt diorama, a small wool bear stands on a stool fitting an enamel mug over the leaky roof of a lighthouse built from a tea tin. Shoot from tabletop height at the instant a fat raindrop splashes off the upturned mug, with the lamp still glowing through a little window below. Keep the stitches, chipped enamel, and folded edges of the tin visible.",
+      "sampled": true,
+      "selected": true
+    },
+    {
+      "label": "1.1",
+      "text": "From sand level on a moonlit turtle beach, we see a bear on the lighthouse gallery swing a curved black screen over the landward half of the lantern. Its shadow has just reached a clutch of hatchlings, which are crawling toward the silver surf, while a clear yellow beam still reaches a fishing boat offshore. Render it as a midnight-blue screen print with small, sharp shapes for the turtles’ flippers.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.2",
+      "text": "A brown bear steadies a teacup-sized lighthouse on a harbor wall and lowers a new wick into its open brass lantern with tweezers. From the deck of a mouse’s walnut-shell ferry, the tower fills the foreground and one enormous brown eye peers through the lantern glass to check the fit. Use a shallow-focus photograph of a handmade miniature, with salt crust on the masonry and stray fur caught on the rough stone.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.3",
+      "text": "Four black bears are rehanging the fog bell in a lighthouse arch. Seen from the courtyard below, two haul on the same rope, a third steadies the swinging bronze rim with both paws, and the fourth leans across the crossbeam to slip the pin into place. Make it a two-color woodcut, with the one pale rope easy to follow against the dark bears and brickwork.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.4",
+      "text": "At low tide a grizzly in a broad harness tows a squat striped lighthouse on runners across a sandbank. Look straight down as the bear stops at the edge of the new green channel, with two long parallel grooves leading back to the dry, winding bed of the old one. Paint the scene in flat gouache, with red bands on the tower and tiny scalloped ridges in the tan sand.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.5",
+      "text": "A keeper bear sits cross-legged on a lighthouse gallery at dusk, offering a saucer of nectar to a luminous moth as broad as its lap. Seen from just outside the railing, the moth is stepping from the bear’s wrist onto a perch inside the open lantern, where the great ringed lens catches the green glow of its wings. Draw it in colored pencil on black paper, picking out the bear’s claws, the moth’s feathered antennae and the distant whitecaps in narrow strokes of light.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.6",
+      "text": "At sunrise, a brown bear in a keeper’s waistcoat lowers a brass snuffer over the wick of a lighthouse lamp. Look across the burner at the last crescent of flame beneath the snuffer, with the sun already clear of the sea through the opposite window. Use transparent watercolor washes for the dawn and a fine sepia line for the bear’s paw and the hardware.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.13",
+      "text": "Fog has erased the shore except for a wedge of masonry and the bell gallery projecting from the lighthouse wall. Look straight up from a passing dinghy as a bear hauls the rope and the clapper meets the lip of the bronze bell. Make it a charcoal drawing on gray paper, with rubbed-out fog swallowing the tower above and the dinghy’s wet gunwale cutting across the bottom corner.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.14",
+      "text": "A cutaway of a lighthouse reveals four bears passing red buckets up its spiral stair to fill the lamp’s oil tank. Freeze the relay just as the smallest keeper at the top takes a bucket in both paws and the oldest, one landing below, lets go. Draw the tower straight on in ink and flat gouache, with pale stone, deep blue uniforms and the four red buckets easy to follow from cellar to lantern.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "1.15",
+      "text": "From the lantern-room doorway, look down a short wooden passage at a bear asleep on a bunk, one enormous foot sticking out from under the quilt. In the near foreground a newly mended shutter latch holds fast against a gust, its bright screw heads beside an open tin and a curl of fresh pine. Make a quiet watercolor with a crisp, sunlit latch and a single soft brown wash for the sleeping keeper at the far end.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.1",
+      "text": "On the lighthouse gallery, a bear slips a thick felt sleeve over the clapper just as it swings back from the bronze lip. From inside the bell, look past the bear’s paw to a clear blue harbor and the last wisps of fog lifting off the roofs. Paint the scene in gouache, with a dark green arc of bronze around the sunlit opening and tufts of red felt caught on the bear’s claws.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.3",
+      "text": "In the stone workshop at the foot of the lighthouse, a bear taps the last piece of clay mold from a newly cast bell, uncovering a raised band of scallop shells around its rim. Look across the workbench at paw height, with the empty bell bracket visible through the open door against the sea. Render it in warm egg tempera, picking out the clay crumbs and the narrow glint along the first exposed shell.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.4",
+      "text": "Look down from the open mail hatch of an airship as it glides over a sea of cloud. A lighthouse lantern breaks the surface directly below, and a bear on its roof has just finished brushing snow off a crimson arrow that points the pilot toward the harbor; bristles still trail across the arrowhead. Give the picture the flat color and crisp edges of a screen print, with the hatch rim and a dangling mailbag framing the round roof.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.7",
+      "text": "In the lantern room, a brown bear presses one ear to the floor while the beam turns overhead. In a cutaway of the floor beneath that ear, one tooth of the great brass drive wheel has broken loose and is dropping onto the boards. Draw a close side view in the fine ink lines and thin amber washes of an old machinery manual.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.9",
+      "text": "A little lighthouse on six long heron legs strides through the shallows while its bear keeper pursues it in a rowboat. Seen broadside at water level, the bear hooks the trailing boarding ladder with one oar just as the tower lifts a foot to step over the breakwater. Paint the scene in loose gray-green gouache, with a sharp vermilion stripe around the tower.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.13",
+      "text": "Inside a lighthouse lantern room, a cast-iron bear rides a toothed rail around the lens, one forepaw pressing a felt pad to the glass. Catch it halfway through a sweep, with the harbor coming into focus through the clean arc and still hazy through the salt on either side. Look out through the lens from beside the bulb in a hand-tinted technical engraving, close enough to see the pivot pin in the bear’s shoulder.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "2.14",
+      "text": "A great hollow pear tree serves as a lighthouse, with a round iron balcony girdling its trunk and a lamp shining through an opening high in the wood. On the balcony a brown bear bends a leafy shoot away from the opening and ties it to the rail, letting a wedge of light reach a little fishing boat below. Look up from the boat in a woodcut washed with pear green and amber, with one ripe pear hanging beside the lantern.",
+      "sampled": true,
+      "selected": false
+    },
+    {
+      "label": "2.15",
+      "text": "Make a four-panel strip of the same white lighthouse and the same grizzly, seen from one spot across a cove. At first frost the bear paints the iron door, in deep snow it digs out the steps, during a gale it holds a loose shutter against the wall, and at the thaw it hangs the repaired shutter back on its hinges. Keep the horizon level across all four ink-and-watercolor panels so the red shutter and the rising and falling snowline carry the eye along.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "3.5",
+      "text": "At a signal-light test, a black bear on a rocky headland watches the distant lighthouse through a brass telescope, one paw poised over a chart of numbered sightlines. We look over its shoulder just as the beam crosses the eyepiece and the bear pencils a tick beside the third line. Make a spare two-color screenprint, midnight blue for the bear, rocks and water, and apricot for the chart and the long wedge of light.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "3.7",
+      "text": "A lighthouse keeper bear eases the inner sash shut beside a sleeping cub, just as the fog bell on the gallery takes another blow. Look from the cub's pillow through the two panes of glass, where the keeper's face appears twice and the clapper meets the rim beyond. Work in soft pastel, with warm apricot on the cub's ear and cold gray morning light outside.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "3.11",
+      "text": "Cut the white lighthouse open from lantern to bedrock on a night of driving snow. A little wind wheel outside the gallery turns a shaft geared to the lamp reflector, and the beam sweeps the black cove. At the foot of the shaft the grizzly sleeps on a mattress of shavings, its big spanner hung on a peg within reach. Draw the machinery in fine copper-colored lines over a deep blue woodcut.",
+      "sampled": true,
+      "selected": false
+    },
+    {
+      "label": "3.14",
+      "text": "Look straight down the spiral stairs of a lighthouse on a dry, still afternoon. A trail of red hind-paw prints winds up from an overturned paint tray to the landing where the grizzly has finally turned around and seen what it did. It sits with one pink-soled foot in the air, scrubbing the nearest print with a soaked rag. Use a two-color linocut, with scarlet ink for the paint and charcoal for the bear, stairs and rail.",
+      "sampled": false,
+      "selected": false
+    },
+    {
+      "label": "3.15",
+      "text": "Four narrow pencil drawings catch half a second beside the unlit lighthouse lamp, with the sea visible through the lantern-room glazing. From the same close side view, a tall glass chimney slips off its brass seat, tips beyond the edge, drops, then lands upright in the grizzly’s cupped paws. Give the glass just two white highlights so the eye can follow it all the way down against the bear’s dark apron.",
+      "sampled": false,
+      "selected": false
+    }
+  ],
+  "draws": [
+    {
+      "stage": "iteration_1_parents",
+      "population": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "method": "random.Random(seed).sample(population, 3)",
+      "seed_hex": "0xb4a5412b90c11cd5e195d7426a9a57adbbad8492b82cf5522643112c5e538f74",
+      "result": [
+        "S3",
+        "S5",
+        "S1"
+      ],
+      "stdout_verbatim": "{\"seed_hex\": \"0xb4a5412b90c11cd5e195d7426a9a57adbbad8492b82cf5522643112c5e538f74\", \"draw\": [\"S3\", \"S5\", \"S1\"]}\n"
+    },
+    {
+      "stage": "iteration_2_parents",
+      "population": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "1.10",
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15"
+      ],
+      "method": "random.Random(seed).sample(population, 3)",
+      "seed_hex": "0x7014f3c8d84341c6192021be4e59605aee7f3d9897dae08d3f582e5132e89354",
+      "result": [
+        "1.13",
+        "1.3",
+        "1.2"
+      ],
+      "stdout_verbatim": "{\"seed_hex\": \"0x7014f3c8d84341c6192021be4e59605aee7f3d9897dae08d3f582e5132e89354\", \"draw\": [\"1.13\", \"1.3\", \"1.2\"]}\n"
+    },
+    {
+      "stage": "iteration_3_parents",
+      "population": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "2.15"
+      ],
+      "method": "random.Random(seed).sample(population, 3)",
+      "seed_hex": "0x3afabe61127e569d02f6a0bda1725079d51a5de44ecd3e943a63ee1c204035ad",
+      "result": [
+        "2.13",
+        "2.1",
+        "2.15"
+      ],
+      "stdout_verbatim": "{\"seed_hex\": \"0x3afabe61127e569d02f6a0bda1725079d51a5de44ecd3e943a63ee1c204035ad\", \"draw\": [\"2.13\", \"2.1\", \"2.15\"]}\n"
+    },
+    {
+      "stage": "render_sample",
+      "population": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.13",
+        "1.14",
+        "1.15",
+        "2.1",
+        "2.3",
+        "2.4",
+        "2.7",
+        "2.9",
+        "2.13",
+        "2.14",
+        "2.15",
+        "3.5",
+        "3.7",
+        "3.11",
+        "3.14",
+        "3.15"
+      ],
+      "method": "random.Random(seed).sample(population, 3)",
+      "seed_hex": "0xb9e451fbd010158181d42702bb094b53313b4d269c9e1c12344f399ed1e75ed",
+      "result": [
+        "2.14",
+        "S5",
+        "3.11"
+      ],
+      "stdout_verbatim": "{\"seed_hex\": \"0xb9e451fbd010158181d42702bb094b53313b4d269c9e1c12344f399ed1e75ed\", \"draw\": [\"2.14\", \"S5\", \"3.11\"]}\n"
+    },
+    {
+      "stage": "final_selection",
+      "population": [
+        "2.14",
+        "S5",
+        "3.11"
+      ],
+      "method": "random.Random(seed).choice(population)",
+      "seed_hex": "0x1d3acf7d91470f30cccdef7d842835584996852f807f3b1923b9061173cac218",
+      "result": "S5",
+      "stdout_verbatim": "{\"seed_hex\": \"0x1d3acf7d91470f30cccdef7d842835584996852f807f3b1923b9061173cac218\", \"draw\": \"S5\"}\n"
+    }
+  ],
+  "sampled_labels": [
+    "2.14",
+    "S5",
+    "3.11"
+  ],
+  "renders": [
+    {
+      "label": "2.14",
+      "prompt": "A great hollow pear tree serves as a lighthouse, with a round iron balcony girdling its trunk and a lamp shining through an opening high in the wood. On the balcony a brown bear bends a leafy shoot away from the opening and ties it to the rail, letting a wedge of light reach a little fishing boat below. Look up from the boat in a woodcut washed with pear green and amber, with one ripe pear hanging beside the lantern.",
+      "file": "original-2.14.png",
+      "width": 1199,
+      "height": 1312,
+      "format": "PNG",
+      "sha256": "0b577a1d5b9f33b5b8d413f78c0e72e95086d4129f14b80409021a5cfe28d565"
+    },
+    {
+      "label": "S5",
+      "prompt": "Keeping the light dry. In a handmade felt diorama, a small wool bear stands on a stool fitting an enamel mug over the leaky roof of a lighthouse built from a tea tin. Shoot from tabletop height at the instant a fat raindrop splashes off the upturned mug, with the lamp still glowing through a little window below. Keep the stitches, chipped enamel, and folded edges of the tin visible.",
+      "file": "original-S5.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "sha256": "35e6e1d886330d47faf8f7d1e67222e2ed7dec4aad1a19b887c57079f517f734"
+    },
+    {
+      "label": "3.11",
+      "prompt": "Cut the white lighthouse open from lantern to bedrock on a night of driving snow. A little wind wheel outside the gallery turns a shaft geared to the lamp reflector, and the beam sweeps the black cove. At the foot of the shaft the grizzly sleeps on a mattress of shavings, its big spanner hung on a peg within reach. Draw the machinery in fine copper-colored lines over a deep blue woodcut.",
+      "file": "original-3.11.png",
+      "width": 1199,
+      "height": 1312,
+      "format": "PNG",
+      "sha256": "466a0778006708e128daf2f668b6b5feb37187d0774c090b9ae5d75b119d63bc"
+    }
+  ],
+  "final_selected_label": "S5"
+}

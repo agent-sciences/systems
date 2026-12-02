@@ -39,620 +39,94 @@
       "singlePromptSha256": "fa652a6d9d8856981472e6afbd76d88216c4c044a7a0987691cfea57a2a6f59f"
     },
     "create-an-image": {
-      "model": "Qwen2.5-7B-Instruct (Q4_K_M) + gpt-image",
-      "renderer": "gpt-image",
-      "workflowRevision": "89737468070e",
-      "workflowDefinition": "https://github.com/agent-sciences/systems/blob/668fb5c7a2cab55ad962449158a75541f64370cb/create-an-image/system.json",
-      "rendererNote": "All four images used the same built-in image generation tool. Each call received only the corresponding image prompt. The tool does not expose a more specific model version.",
+      "model": "GPT-6.2 Astra Extra High",
+      "renderer": "ChatGPT Work built-in image generation",
+      "workflowSession": "https://chatgpt.com/c/6b0f6759-ed10-83e8-a563-497035f0d474",
+      "singlePromptSession": "https://chatgpt.com/c/6b0f6752-5d60-83e8-87f1-844182cb9806",
+      "workflowRevision": "b3bad1c69eec",
+      "workflowDefinition": "https://github.com/agent-sciences/systems/blob/2d16a4e910bd29fe8dd57337deae86ec9df8a9e7/create-an-image/system.json",
+      "rendererNote": "Both independent conversations used the same model setting and the built-in image generator. The UI did not identify the renderer’s version.",
       "workflow": {
-        "concept": "A bear taking care of a lighthouse",
-        "randomSeed": 3107,
-        "seedLabels": [
-          "S1",
-          "S2",
-          "S3",
-          "S4",
-          "S5"
-        ],
-        "rounds": [
-          {
-            "selectedParents": [
-              "S2",
-              "S5",
-              "S4"
-            ],
-            "newOptions": [
-              "1.1",
-              "1.2",
-              "1.3",
-              "1.4",
-              "1.5",
-              "1.6",
-              "1.7",
-              "1.8",
-              "1.9",
-              "1.10",
-              "1.11",
-              "1.12",
-              "1.13",
-              "1.14",
-              "1.15"
-            ],
-            "noveltyDecisions": {
-              "1.1": "add",
-              "1.2": "add",
-              "1.3": "add",
-              "1.4": "add",
-              "1.5": "add",
-              "1.6": "S5",
-              "1.7": "S5",
-              "1.8": "add",
-              "1.9": "add",
-              "1.10": "add",
-              "1.11": "add",
-              "1.12": "add",
-              "1.13": "add",
-              "1.14": "add",
-              "1.15": "S4"
-            },
-            "omittedAsDuplicatesOf": {
-              "1.6": "S5",
-              "1.7": "S5",
-              "1.15": "S4"
-            },
-            "noveltyList": [
-              "S1",
-              "S2",
-              "S3",
-              "S4",
-              "S5",
-              "1.1",
-              "1.2",
-              "1.3",
-              "1.4",
-              "1.5",
-              "1.8",
-              "1.9",
-              "1.10",
-              "1.11",
-              "1.12",
-              "1.13",
-              "1.14"
-            ]
-          },
-          {
-            "selectedParents": [
-              "1.3",
-              "1.5",
-              "1.8"
-            ],
-            "newOptions": [
-              "2.1",
-              "2.2",
-              "2.3",
-              "2.4",
-              "2.5",
-              "2.6",
-              "2.7",
-              "2.8",
-              "2.9",
-              "2.10",
-              "2.11",
-              "2.12",
-              "2.13",
-              "2.14",
-              "2.15"
-            ],
-            "noveltyDecisions": {
-              "2.1": "add",
-              "2.2": "add",
-              "2.3": "add",
-              "2.4": "add",
-              "2.5": "add",
-              "2.6": "S2",
-              "2.7": "S2",
-              "2.8": "S2",
-              "2.9": "S2",
-              "2.10": "S2",
-              "2.11": "S5",
-              "2.12": "S5",
-              "2.13": "S5",
-              "2.14": "S5",
-              "2.15": "S5"
-            },
-            "omittedAsDuplicatesOf": {
-              "2.6": "S2",
-              "2.7": "S2",
-              "2.8": "S2",
-              "2.9": "S2",
-              "2.10": "S2",
-              "2.11": "S5",
-              "2.12": "S5",
-              "2.13": "S5",
-              "2.14": "S5",
-              "2.15": "S5"
-            },
-            "noveltyList": [
-              "S1",
-              "S2",
-              "S3",
-              "S4",
-              "S5",
-              "1.1",
-              "1.2",
-              "1.3",
-              "1.4",
-              "1.5",
-              "1.8",
-              "1.9",
-              "1.10",
-              "1.11",
-              "1.12",
-              "1.13",
-              "1.14",
-              "2.1",
-              "2.2",
-              "2.3",
-              "2.4",
-              "2.5"
-            ]
-          },
-          {
-            "selectedParents": [
-              "2.11",
-              "2.5",
-              "2.12"
-            ],
-            "newOptions": [
-              "3.1",
-              "3.2",
-              "3.3",
-              "3.4",
-              "3.5",
-              "3.6",
-              "3.7",
-              "3.8",
-              "3.9",
-              "3.10",
-              "3.11",
-              "3.12",
-              "3.13",
-              "3.14",
-              "3.15"
-            ],
-            "noveltyDecisions": {
-              "3.1": "add",
-              "3.2": "add",
-              "3.3": "add",
-              "3.4": "add",
-              "3.5": "add",
-              "3.6": "add",
-              "3.7": "add",
-              "3.8": "add",
-              "3.9": "add",
-              "3.10": "add",
-              "3.11": "add",
-              "3.12": "add",
-              "3.13": "add",
-              "3.14": "add",
-              "3.15": "add"
-            },
-            "omittedAsDuplicatesOf": {},
-            "noveltyList": [
-              "S1",
-              "S2",
-              "S3",
-              "S4",
-              "S5",
-              "1.1",
-              "1.2",
-              "1.3",
-              "1.4",
-              "1.5",
-              "1.8",
-              "1.9",
-              "1.10",
-              "1.11",
-              "1.12",
-              "1.13",
-              "1.14",
-              "2.1",
-              "2.2",
-              "2.3",
-              "2.4",
-              "2.5",
-              "3.1",
-              "3.2",
-              "3.3",
-              "3.4",
-              "3.5",
-              "3.6",
-              "3.7",
-              "3.8",
-              "3.9",
-              "3.10",
-              "3.11",
-              "3.12",
-              "3.13",
-              "3.14",
-              "3.15"
-            ]
-          }
-        ],
-        "options": [
-          {
-            "id": "S1",
-            "idea": "A brown bear standing in front of a small lighthouse with a lantern glowing. The bear is gently placing a wooden plank on the steps leading to the lantern. The moment is serene, with the bear looking up at the light, and the viewpoint is from the side, showing the bear's face and the lighthouse in full view."
-          },
-          {
-            "id": "S2",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "S3",
-            "idea": "A polar bear sitting on the steps of a lighthouse, looking down at the ocean below. The bear is holding a small lantern in its paws, and the moment is during the daytime. The viewpoint is from the top of the lighthouse, showing the bear's face and the vast ocean in the background."
-          },
-          {
-            "id": "S4",
-            "idea": "A grizzly bear standing beside a lighthouse, with a fire extinguisher in its mouth. The bear is looking at the extinguisher, and the moment is during a fire drill. The viewpoint is from the side, showing the bear's face and the lighthouse, with smoke billowing from the lighthouse's door."
-          },
-          {
-            "id": "S5",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.1",
-            "parent": "S2",
-            "assumption": "The bear is black.",
-            "idea": "A brown bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "1.2",
-            "parent": "S2",
-            "assumption": "The bear is standing on the roof.",
-            "idea": "A black bear sitting inside the lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "1.3",
-            "parent": "S2",
-            "assumption": "The moment is nighttime.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is daytime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "1.4",
-            "parent": "S2",
-            "assumption": "The viewpoint is from below.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from above, looking down at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "1.5",
-            "parent": "S2",
-            "assumption": "The bear is holding a flashlight.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a lantern. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "1.6",
-            "parent": "S5",
-            "assumption": "The bear is white.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.7",
-            "parent": "S5",
-            "assumption": "The child is in the bear's arms.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child standing beside it. The child is pointing at the lantern, and the moment is during a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.8",
-            "parent": "S5",
-            "assumption": "The moment is during a family visit.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.9",
-            "parent": "S5",
-            "assumption": "The viewpoint is from the side.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a family visit. The viewpoint is from above, looking down on the bear and child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.10",
-            "parent": "S5",
-            "assumption": "The child is pointing at the lantern.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is looking at the ocean, and the moment is during a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "1.11",
-            "parent": "S4",
-            "assumption": "The bear is taking care of the lighthouse.",
-            "idea": "A grizzly bear is standing beside a lighthouse, with a fire extinguisher in its mouth. The bear is looking at the lighthouse, and the moment is during a fire drill. The viewpoint is from the side, showing the bear's face and the lighthouse, with smoke billowing from the lighthouse's door."
-          },
-          {
-            "id": "1.12",
-            "parent": "S4",
-            "assumption": "The moment is during a fire drill.",
-            "idea": "A grizzly bear is standing beside a lighthouse, with a fire extinguisher in its mouth. The bear is looking at the extinguisher, and the moment is during a routine maintenance check. The viewpoint is from the side, showing the bear's face and the lighthouse, with no smoke visible."
-          },
-          {
-            "id": "1.13",
-            "parent": "S4",
-            "assumption": "The viewpoint is from the side.",
-            "idea": "A grizzly bear is standing beside a lighthouse, with a fire extinguisher in its mouth. The bear is looking at the extinguisher, and the moment is during a fire drill. The viewpoint is from above, showing the bear's entire body and the lighthouse, with smoke billowing from the lighthouse's door."
-          },
-          {
-            "id": "1.14",
-            "parent": "S4",
-            "assumption": "The bear is holding a fire extinguisher.",
-            "idea": "A grizzly bear is standing beside a lighthouse, with a fire hose in its mouth. The bear is looking at the hose, and the moment is during a fire drill. The viewpoint is from the side, showing the bear's face and the lighthouse, with smoke billowing from the lighthouse's door."
-          },
-          {
-            "id": "1.15",
-            "parent": "S4",
-            "assumption": "Smoke is billowing from the lighthouse's door.",
-            "idea": "A grizzly bear is standing beside a lighthouse, with a fire extinguisher in its mouth. The bear is looking at the extinguisher, and the moment is during a fire drill. The viewpoint is from the side, showing the bear's face and the lighthouse, with no smoke visible."
-          },
-          {
-            "id": "2.1",
-            "parent": "1.3",
-            "assumption": "The moment is daytime.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is nighttime, and the beam of light illuminates the dark sky, casting shadows on the lighthouse walls. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light creating a dramatic silhouette against the night."
-          },
-          {
-            "id": "2.2",
-            "parent": "1.3",
-            "assumption": "The viewpoint is from below, looking up at the bear and the lighthouse.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from the top of the lighthouse, looking down at the bear, with the beam of light shining directly into the camera, creating a stark and intimate scene."
-          },
-          {
-            "id": "2.3",
-            "parent": "1.3",
-            "assumption": "The bear is standing on the roof of the lighthouse.",
-            "idea": "A black bear stands on the ground, holding a flashlight. The moment is daytime, and the beam of light illuminates the lighthouse, which appears to be in the distance. The viewpoint is from below, looking up at the lighthouse, with the beam of light creating a beam of light that stretches towards the horizon."
-          },
-          {
-            "id": "2.4",
-            "parent": "1.3",
-            "assumption": "The bear is holding a flashlight.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a lantern. The moment is daytime, and the lantern casts a warm glow over the lighthouse and the surrounding area. The viewpoint is from below, looking up at the bear and the lighthouse, with the lantern light creating a cozy and inviting atmosphere."
-          },
-          {
-            "id": "2.5",
-            "parent": "1.3",
-            "assumption": "The lighthouse is a standard structure.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from below, looking up at the bear and the lighthouse, which is actually a giant hourglass, with the beam of light creating a unique and surreal effect on the sand inside."
-          },
-          {
-            "id": "2.6",
-            "parent": "1.5",
-            "assumption": "The bear is black.",
-            "idea": "A brown bear standing on the roof of a lighthouse, holding a lantern. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "2.7",
-            "parent": "1.5",
-            "assumption": "The bear is on the roof of the lighthouse.",
-            "idea": "A black bear standing inside the lighthouse, holding a lantern. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "2.8",
-            "parent": "1.5",
-            "assumption": "The moment is nighttime.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a lantern. The bear is shining the light towards the horizon, and the moment is daytime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "2.9",
-            "parent": "1.5",
-            "assumption": "The viewpoint is from below.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a lantern. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from above, looking down at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "2.10",
-            "parent": "1.5",
-            "assumption": "The bear is holding a lantern.",
-            "idea": "A black bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky."
-          },
-          {
-            "id": "2.11",
-            "parent": "1.8",
-            "assumption": "The bear is white.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "2.12",
-            "parent": "1.8",
-            "assumption": "The child is pointing at the lantern.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is looking up at the bear, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "2.13",
-            "parent": "1.8",
-            "assumption": "The moment is during a school field trip.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "2.14",
-            "parent": "1.8",
-            "assumption": "The viewpoint is from the side.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from above, showing the bear's and child's faces, with the lighthouse in the background."
-          },
-          {
-            "id": "2.15",
-            "parent": "1.8",
-            "assumption": "The lighthouse is in the background.",
-            "idea": "A white bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the foreground."
-          },
-          {
-            "id": "3.1",
-            "parent": "2.11",
-            "assumption": "The bear is brown.",
-            "idea": "A white polar bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from the side, showing the polar bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.2",
-            "parent": "2.11",
-            "assumption": "The child is present.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with no one in its arms. The moment is during a school field trip, and the bear looks contemplative. The viewpoint is from the side, showing the bear's face and the lighthouse in the background."
-          },
-          {
-            "id": "3.3",
-            "parent": "2.11",
-            "assumption": "The moment is during a school field trip.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a regular afternoon. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.4",
-            "parent": "2.11",
-            "assumption": "The viewpoint is from the side.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from above, looking down at the bear and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.5",
-            "parent": "2.11",
-            "assumption": "The bear is taking care of the lighthouse.",
-            "idea": "A brown bear standing on the steps of a lighthouse, with a small child in its arms. The child is pointing at the lantern, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background. The bear is looking at the child with a curious expression, as if it's observing the child's interest in the lighthouse."
-          },
-          {
-            "id": "3.6",
-            "parent": "2.5",
-            "assumption": "The lighthouse is a giant hourglass.",
-            "idea": "A black bear stands on the roof of a traditional lighthouse, holding a flashlight. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from below, looking up at the bear and the lighthouse, which is actually a giant hourglass, with the beam of light creating a unique and surreal effect on the sand inside."
-          },
-          {
-            "id": "3.7",
-            "parent": "2.5",
-            "assumption": "The bear is holding a flashlight.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a camera. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from below, looking up at the bear and the lighthouse, which is actually a giant hourglass, with the beam of light creating a unique and surreal effect on the sand inside."
-          },
-          {
-            "id": "3.8",
-            "parent": "2.5",
-            "assumption": "The moment is daytime.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is nighttime, and the beam of light illuminates the night sky. The viewpoint is from below, looking up at the bear and the lighthouse, which is actually a giant hourglass, with the beam of light creating a unique and surreal effect on the sand inside."
-          },
-          {
-            "id": "3.9",
-            "parent": "2.5",
-            "assumption": "The viewpoint is from below.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from above, looking down at the bear and the lighthouse, which is actually a giant hourglass, with the beam of light creating a unique and surreal effect on the sand inside."
-          },
-          {
-            "id": "3.10",
-            "parent": "2.5",
-            "assumption": "The lighthouse is a giant hourglass.",
-            "idea": "A black bear stands on the roof of a lighthouse, holding a flashlight. The moment is daytime, and the beam of light illuminates the sky. The viewpoint is from below, looking up at the bear and the lighthouse, which is actually a giant telescope, with the beam of light creating a unique and surreal effect on the distant horizon."
-          },
-          {
-            "id": "3.11",
-            "parent": "2.12",
-            "assumption": "The bear is white.",
-            "idea": "A black bear stands on the steps of a lighthouse, with a small child in its arms. The child looks up at the bear with wide eyes, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.12",
-            "parent": "2.12",
-            "assumption": "The child is in the bear's arms.",
-            "idea": "A white bear stands on the steps of a lighthouse, with a small child standing beside it. The child looks up at the bear with a mix of fear and curiosity, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.13",
-            "parent": "2.12",
-            "assumption": "The moment is during a school field trip.",
-            "idea": "A white bear stands on the steps of a lighthouse, with a small child in its arms. The child looks up at the bear with a mix of awe and fear, and the moment is during a family visit. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.14",
-            "parent": "2.12",
-            "assumption": "The viewpoint is from the side.",
-            "idea": "A white bear stands on the steps of a lighthouse, with a small child in its arms. The child looks up at the bear with a mix of fear and wonder, and the moment is during a school field trip. The viewpoint is from above, looking down at the bear and the child, with the lighthouse in the background."
-          },
-          {
-            "id": "3.15",
-            "parent": "2.12",
-            "assumption": "The lighthouse is in the background.",
-            "idea": "A white bear stands on the steps of a lighthouse, with a small child in its arms. The child looks up at the bear with a mix of fear and curiosity, and the moment is during a school field trip. The viewpoint is from the side, showing the bear's face and the child, with the lighthouse prominently in the foreground."
-          }
-        ],
-        "sampled": [
-          "3.2",
-          "1.2",
-          "1.1"
-        ],
-        "noveltyList": [
-          "S1",
-          "S2",
-          "S3",
-          "S4",
+        "searchRecord": "create-an-image/search-record.json",
+        "searchRecordSha256": "431279d162a8865c3b93cc3426c0c17ca766d59f0739a335860c44aba34790f8",
+        "searchAndRenderDefinition": "https://raw.githubusercontent.com/agent-sciences/systems/668fb5c7a2cab55ad962449158a75541f64370cb/create-an-image/README.md",
+        "recordingNote": "The search and all three renders were recorded under the preceding revision. The original JSON preserves its random final draw. The current revision uses the independent verifier’s decision below.",
+        "sampledLabels": [
+          "2.14",
           "S5",
-          "1.1",
-          "1.2",
-          "1.3",
-          "1.4",
-          "1.5",
-          "1.8",
-          "1.9",
-          "1.10",
-          "1.11",
-          "1.12",
-          "1.13",
-          "1.14",
-          "2.1",
-          "2.2",
-          "2.3",
-          "2.4",
-          "2.5",
-          "3.1",
-          "3.2",
-          "3.3",
-          "3.4",
-          "3.5",
-          "3.6",
-          "3.7",
-          "3.8",
-          "3.9",
-          "3.10",
-          "3.11",
-          "3.12",
-          "3.13",
-          "3.14",
-          "3.15"
+          "3.11"
         ],
-        "final": "1.2",
         "rendererCalls": [
           {
-            "label": "3.2",
-            "imagePrompt": "A brown bear standing on the steps of a lighthouse, with no one in its arms. The moment is during a school field trip, and the bear looks contemplative. The viewpoint is from the side, showing the bear's face and the lighthouse in the background.",
-            "file": "sampled-3.2.webp",
-            "originalPngSha256": "676225f9e7d89fdbbe9867448e00ffc71f7609402450a0c4caf656a51033a4a7",
-            "displayWebpSha256": "b4a639ae665d52340ee2157ea889db8960c94645f5e96a70cb16c87229317098"
+            "label": "2.14",
+            "imagePrompt": "A great hollow pear tree serves as a lighthouse, with a round iron balcony girdling its trunk and a lamp shining through an opening high in the wood. On the balcony a brown bear bends a leafy shoot away from the opening and ties it to the rail, letting a wedge of light reach a little fishing boat below. Look up from the boat in a woodcut washed with pear green and amber, with one ripe pear hanging beside the lantern.",
+            "file": "sampled-2.14.webp",
+            "originalPngSha256": "0b577a1d5b9f33b5b8d413f78c0e72e95086d4129f14b80409021a5cfe28d565",
+            "displayWebpSha256": "36472e892ef5841e12f3a2bd873060686d3b03e49c924a49d68ae1207f3d6a7a"
           },
           {
-            "label": "1.2",
-            "imagePrompt": "A black bear sitting inside the lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky.",
+            "label": "S5",
+            "imagePrompt": "Keeping the light dry. In a handmade felt diorama, a small wool bear stands on a stool fitting an enamel mug over the leaky roof of a lighthouse built from a tea tin. Shoot from tabletop height at the instant a fat raindrop splashes off the upturned mug, with the lamp still glowing through a little window below. Keep the stitches, chipped enamel, and folded edges of the tin visible.",
+            "file": "sampled-S5.webp",
+            "originalPngSha256": "35e6e1d886330d47faf8f7d1e67222e2ed7dec4aad1a19b887c57079f517f734",
+            "displayWebpSha256": "b9122eab4d825940330811e7a546acaf09c2e20dc12e681358e1e94e3f68ecdf"
+          },
+          {
+            "label": "3.11",
+            "imagePrompt": "Cut the white lighthouse open from lantern to bedrock on a night of driving snow. A little wind wheel outside the gallery turns a shaft geared to the lamp reflector, and the beam sweeps the black cove. At the foot of the shaft the grizzly sleeps on a mattress of shavings, its big spanner hung on a peg within reach. Draw the machinery in fine copper-colored lines over a deep blue woodcut.",
             "file": "workflow-output.webp",
-            "originalPngSha256": "a854518d6321656c77f7c58352a42eb84408471a99ebba0a47e22ac683bac956",
-            "displayWebpSha256": "cb44e29e2a21985c974078ec0e78b21a2887bb3debc17d57e4096e002b364b84"
-          },
-          {
-            "label": "1.1",
-            "imagePrompt": "A brown bear standing on the roof of a lighthouse, holding a flashlight. The bear is shining the light towards the horizon, and the moment is nighttime. The viewpoint is from below, looking up at the bear and the lighthouse, with the beam of light illuminating the sky.",
-            "file": "sampled-1.1.webp",
-            "originalPngSha256": "a7c19446d474f34bea97c099c3abfc18dca24c39dcf1430468bcf4a33476b439",
-            "displayWebpSha256": "08da3949c48bb6edcbb2009ce1da06dd72e2765fc77585fc3f2b64fdc9e05d47"
+            "originalPngSha256": "466a0778006708e128daf2f668b6b5feb37187d0774c090b9ae5d75b119d63bc",
+            "displayWebpSha256": "548de415ddc6093723a980749870744e93b5663eb913842222a76f7d5bde6f65"
           }
-        ]
+        ],
+        "verifier": {
+          "session": "https://chatgpt.com/c/6b0f6759-ed10-83e8-a563-497035f0d474",
+          "model": "GPT-6.2 Astra Extra High",
+          "inputSeedLabels": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ],
+          "inputImageLabels": [
+            "2.14",
+            "S5",
+            "3.11"
+          ],
+          "imagesInspected": true,
+          "executionNote": "The fresh, isolated Astra Extra High verifier confirmed it viewed all three original PNGs in draw order. Its answer follows verbatim.",
+          "selectedLabel": "3.11",
+          "scores": {
+            "2.14": 7,
+            "S5": 0,
+            "3.11": 10
+          },
+          "output": "3.11\n\n- **2.14 — 7/10.** A fruiting pear tree serves as the lighthouse tower. The bear ties a branch to the gallery rail, making the tree’s growth part of the keeper’s work.\n- **S5 — 0/10.** The bear caps the tea-tin lighthouse with an enamel mug, and the lamp stays lit as rain splashes off the roof. The fifth seed already contains that entire action.\n- **3.11 — 10/10.** A wind wheel drives the beacon while the bear sleeps on a bed of shavings below. The winter storm itself takes the keeper’s shift, giving the bear a way to keep the light turning through hibernation."
+        },
+        "selectedLabel": "3.11"
       },
       "singlePrompt": {
-        "imagePrompt": "A gentle bear standing in front of a lighthouse, carefully cleaning the lens with its paw, the sun setting in the background casting a warm glow over the scene.",
         "file": "single-prompt-output.webp",
-        "originalPngSha256": "288cbb5f5e44041f2d715bf1857cb334afd6480ff0a082545ebbf8b03c62c78a",
-        "displayWebpSha256": "16c6e6e30d8604e3045d14c08f0cffc1e69d27b034590d5edc7ea3c3054c790e",
-        "textModelResponse": {
-          "imagePrompt": "A gentle bear standing in front of a lighthouse, carefully cleaning the lens with its paw, the sun setting in the background casting a warm glow over the scene.",
-          "caption": "Bear Keeper of the Light"
-        }
+        "originalPngSha256": "7ad1b6d6bf2f5445cbbf02f5f3457c534d5aaaeb0f4fbbaf5077651ec381690c",
+        "displayWebpSha256": "e851515981c96f3bdfa7c9aeb8ab948a0c8e60d37f0e891c45c607c04a663670",
+        "response": "One last polish before the boats come home."
       },
-      "workflowOutputSha256": "f897c9ad39b0e28ef7eb0929396c560cec0524c1c09bea5b8393d1d5893d01a2",
-      "singlePromptOutputSha256": "dcdfde624ebbeada278edc4cee57a467562559a7cb294a79b11d7d6d2ae2f9bb",
-      "singlePromptSha256": "4d7b1e3a966a51e1c295056d7b9e74b2655d74d215af37fa5e809eafeb4106dd"
+      "workflowOutputSha256": "603b0b11eea7a299c4ae9d9959f17afef4d5cb64efdb2f79b231b004eca692ed",
+      "singlePromptOutputSha256": "fcf2742f910d6a68a5c0fd7858f2c2c23e39f8f1ff0e8340a33e50ce1a26c311",
+      "singlePromptSha256": "1ac264e0cae9dccd1b42573240c48ce628601bebc6aace70592bdf340e540268",
+      "previousRecordings": [
+        {
+          "workflowRevision": "94a7ff74f4d3",
+          "model": "GPT-6.2 Astra Extra High",
+          "example": "https://github.com/agent-sciences/systems/blob/4aa323c037ae5de37cdbb2e7791b52beecf8145a/create-an-image/example-run.md"
+        },
+        {
+          "workflowRevision": "89737468070e",
+          "model": "Qwen2.5-7B-Instruct (Q4_K_M) + gpt-image",
+          "example": "https://github.com/agent-sciences/systems/blob/79e1c34a69dd0d17d63543fe8b031bc8c91c06d3/create-an-image/example-run.md"
+        }
+      ]
     },
     "review-a-draft": {
       "workflowTranscript": "https://github.com/dcx/ams-blog/blob/6c9e8f5d1a95a2cae33d29cc2dfcc2e74366e34f/framework/example-runs/2026-12-01-v3-starters/review-a-draft.md",
