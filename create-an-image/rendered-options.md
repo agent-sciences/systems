@@ -1,6 +1,6 @@
 # The three sampled images
 
-All three images used the idea text below as the image prompt. After rendering, the workflow drew one of the three uniformly at random.
+All three images used the idea text below as the image prompt. This run was recorded at rev `89737468070e`, when the workflow drew the final image from the three uniformly at random. An independent verifier now picks it.
 
 ## 3.2
 

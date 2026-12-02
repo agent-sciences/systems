@@ -2,6 +2,7 @@
 
 > *Qwen generated and reviewed the ideas. Python sampled three for rendering, then selected the final image at random. The direct answer used the same Qwen model and image tool for one render.*\
 > **Recorded run:** Qwen2.5-7B-Instruct (Q4_K_M) + gpt-image · Three rounds of isolated workers with code-based sampling · 50 ideas proposed · 37 retained · 3 images rendered · rev `89737468070e`\
+> *Note: Recorded from an earlier version of this workflow (`89737468070e`; current rev `b3bad1c69eec`).*\
 > [← Back to workflow README](./README.md)
 
 ## Example input
@@ -10,7 +11,7 @@
 
 > A bear taking care of a lighthouse
 
-## Final output — Final image, its idea and the novelty list
+## Final output — Final image, its idea, the verifier’s scores and the novelty list
 
 ![Workflow image](./workflow-output.webp)
 
