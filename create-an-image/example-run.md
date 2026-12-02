@@ -2,6 +2,7 @@
 
 > *Both runs used GPT-6.2 Astra Extra High in ChatGPT Work with built-in image generation. The workflow rendered three sampled ideas. A fresh verifier selected the final image from the five seeds and the three labeled images. The direct chat received the concept and a request for one image and a short caption.*\
 > **Recorded run:** GPT-6.2 Astra Extra High · ChatGPT Work with isolated agents and an independent image verifier · 50 ideas proposed · 27 retained · 3 images rendered · rev `b3bad1c69eec`\
+> *Note: Recorded from an earlier version of this workflow (`b3bad1c69eec`; current rev `94a7ff74f4d3`).*\
 > [← Back to workflow README](./README.md)
 
 ## Example input
@@ -10,7 +11,7 @@
 
 > A bear taking care of a lighthouse
 
-## Final output — Final image, its idea, the verifier’s scores and the novelty list
+## Final output — Final image and art direction notes
 
 ![Workflow image](./workflow-output.webp)
 
