@@ -1,7 +1,7 @@
 # Example run: Write a story
 
-> *Genuine recorded run (n = 1, 2026-12-01) on Topic: "A bear". All 4 steps ran in separate fresh subagents; the web UI does not export intermediate subagent transcripts.*  
-> **Recorded run:** Claude Fable 5.2 High · 4 fresh subagents (claude.ai Auto) · ~4m 09s · 4 subagents · rev `af5a18020fd2`  
+> *Genuine recorded run (n = 1, 2026-12-01) on Topic: "A bear". All 4 steps ran in separate fresh subagents; the web UI does not export intermediate subagent transcripts.*\
+> **Recorded run:** Claude Fable 5.2 High · 4 fresh subagents (claude.ai Auto) · ~4m 09s · 4 subagents · rev `af5a18020fd2`\
 > [← Back to workflow README](./README.md)
 
 ## Example input
@@ -12,7 +12,7 @@
 
 ## Final output — Finished story
 
-Every Two Hours
+# Every Two Hours
 
 By Wednesday night I knew the file by heart. G-417’s collar logs a position every two hours. From the third of September until the afternoon of the eleventh, every fix sat in the huckleberry basins on the far side of the pass, forty kilometres from the cutbank where Dale Pruett was found. Then the points came over the divide in a line, down the Kispiox drainage, and stopped at him.
 
@@ -45,3 +45,53 @@ It took six days. Cal told them he and Dale had argued over wages on the ninth, 
 G-417 denned in November on a north slope above the basins. Not one fix that autumn, or after she came out in spring, fell within ten kilometres of a road.
 
 The collar is built to drop off on a date. In July it did, and sent its mortality tone, which means only that it has stopped moving. I hiked in alone, nine hours, and found it in the fireweed with the bolt blown clean and a few guard hairs still caught under the housing. I picked the hairs out and put them in my shirt pocket. The collar I carried down in both hands, every two hours of it.
+
+## Single-prompt output
+
+**Model:** Claude Fable 5.2 High
+
+**Prompt**
+
+> Write a finished short story of 500–700 words about the topic below. Give it a title. Topic: A bear
+
+# Windfalls
+
+The bear came on the ninth of October, same as the last six years, and Harlan Voss watched her from the kitchen window with his coffee going cold in his hand.
+
+She was a big sow, black going cinnamon at the muzzle, and she moved through the orchard like a woman in a store she knew well. She passed the Jonagolds without a glance. She went straight to the old Gravenstein at the bottom of the slope, the one Ruth had wanted cut down for a decade because its apples dropped early and went soft, and she sat on her haunches beneath it and began to eat.
+
+Ruth would have been out the door by now. She kept a dented stockpot on a nail by the porch, a wooden spoon inside it, and she would march down through the wet grass in her nightgown and rubber boots, hammering the pot and shouting things a deacon's wife was not supposed to know. The bear would look up, consider her, and go, never fast. She left the way a guest leaves when the host starts stacking chairs.
+
+"That animal is laughing at me," Ruth would say, coming back in with her hem soaked.
+
+"She's not laughing."
+
+"She's not scared, either."
+
+The pot was still on its nail. Harlan had not touched it since March.
+
+He put on his coat and went out, still carrying the cup. He hadn't decided anything; his feet had. The grass was stiff with the first frost and his knees complained on the slope. He stopped at the third row, forty yards from her, close enough to hear the wet crunch of apples and her breath working like a bellows.
+
+She lifted her head. Her nose searched the air. He supposed she was looking for the other one, the loud one with the pot.
+
+"She's not coming," Harlan said.
+
+His voice surprised him. It was the first thing he had said aloud in two days, since the girl at the feed store asked if he wanted his receipt.
+
+The bear watched him a moment longer, then went back to the apples.
+
+He stood until the coffee was gone and his fingers ached. He noticed things. She favored her left front paw. One ear had a notch out of it. She ate the bruised apples first and left the sound ones, the opposite of how any person would do it, and he thought Ruth would have had something to say about that. Ruth had something to say about most things. The house, it turned out, had been held up by her talking; every ceiling seemed lower now.
+
+When the bear finished she rose, shook herself, and walked up the slope instead of down. Harlan's heart went hard. She passed him at ten yards without turning her head, smelling of rain and cider, and went over the stone wall into the timber, unhurried.
+
+The next morning he was at the window before light. She came. The morning after, too. On the fourth day he carried a kitchen chair down to the third row and sat in it under a blanket, and she studied the chair for a long while, deciding, and then ate.
+
+He told her things. Nothing important. That the furnace man was coming Thursday. That their daughter wanted him in Tucson, where there were no apples and no winter. That he had found Ruth's reading glasses in the freezer and laughed, and then had not been able to stop doing the other thing.
+
+The bear chewed.
+
+By the end of the month the Gravenstein was bare and the ground beneath it clean. One morning she didn't come and snow came instead, and he understood she had gone up the mountain to sleep.
+
+He carried the chair back to the house. On the porch he stopped, took the stockpot down from its nail, and turned it over in his hands. Then he hung it back up, a little straighter than before.
+
+In the spring, he thought, he would plant another Gravenstein.

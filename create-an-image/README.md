@@ -19,7 +19,7 @@ Concept: A bear taking care of a lighthouse
 
 <sub>**ChatGPT:** switch the composer from **Chat** to **Work** to spawn real isolated subagents (Chat mode runs a fast single-chat staged fallback).</sub>
 
-[**Edit this workflow in Agent Systems Studio →**](https://agent-sciences.github.io/builder/?repo=agent-sciences%2Fsystems&ref=main&path=create-an-image)  ·  [Agent Sciences Research Initiative →](https://agent-sciences.org/)
+[**Edit this workflow in Agent Systems Studio →**](https://agent-sciences.github.io/builder/?repo=agent-sciences%2Fsystems&ref=main&path=create-an-image)  ·  [**See an example run →**](./example-run.md)  ·  [View the three sampled images](./rendered-options.md)  ·  [Agent Sciences Research Initiative →](https://agent-sciences.org/)
 
 ---
 

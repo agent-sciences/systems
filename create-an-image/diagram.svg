@@ -25,7 +25,7 @@
   </style>
   <rect class="surface" x="1" y="1" width="1906" height="348" rx="14" ry="14"/>
   <text class="title" x="36" y="31">Create an image</text>
-  <text class="subtitle" x="36" y="48">Inputs: Concept  →  Output: Final image, its idea and the novel…</text>
+  <text class="subtitle" x="36" y="48">Inputs: Concept  →  Output: Final image, its idea and the novelty list</text>
   <g class="edge"><path d="M 252 164 L 357 164" marker-end="url(#arrow-green)"/></g>
   <g class="edge"><path d="M 176 205 C 176 308, 760 308, 760 149" marker-end="url(#arrow-green)"/></g>
   <g class="edge"><path d="M 576 164 C 624.6 164, 635.4 105, 681 105" marker-end="url(#arrow-green)"/></g>
@@ -51,8 +51,9 @@
   <rect x="14" y="10" width="147" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7.2" y="2.2" width="5.6" height="3.8" rx="1"/><path d="M10 6v2.2M4.3 10.6V8.6h11.4v2"/><rect x="2.2" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="7.9" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="13.6" y="11.2" width="4.2" height="6.2" rx="1.1"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">2. Work each apart</text>
-  <text class="name" x="14" y="47">Counterfactuals, iter…</text>
-  <text class="meta" x="14" y="67">1 per item · isolated</text>
+  <text class="name" x="14" y="43">Counterfactuals,</text>
+  <text class="name" x="14" y="59">iteration 1</text>
+  <text class="meta" x="14" y="75">1 per item · isolated</text>
 </g>
 <g class="card" transform="translate(684 64)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -60,8 +61,9 @@
   <rect x="14" y="10" width="115" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="4.6"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">3. Work alone</text>
-  <text class="name" x="14" y="47">Novelty list, iterati…</text>
-  <text class="meta" x="14" y="67">1 agent · fresh context</text>
+  <text class="name" x="14" y="43">Novelty list,</text>
+  <text class="name" x="14" y="59">iteration 1</text>
+  <text class="meta" x="14" y="75">1 agent · fresh context</text>
 </g>
 <g class="card" transform="translate(684 182)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -69,8 +71,9 @@
   <rect x="14" y="10" width="147" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7.2" y="2.2" width="5.6" height="3.8" rx="1"/><path d="M10 6v2.2M4.3 10.6V8.6h11.4v2"/><rect x="2.2" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="7.9" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="13.6" y="11.2" width="4.2" height="6.2" rx="1.1"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">4. Work each apart</text>
-  <text class="name" x="14" y="47">Counterfactuals, iter…</text>
-  <text class="meta" x="14" y="67">1 per item · isolated</text>
+  <text class="name" x="14" y="43">Counterfactuals,</text>
+  <text class="name" x="14" y="59">iteration 2</text>
+  <text class="meta" x="14" y="75">1 per item · isolated</text>
 </g>
 <g class="card" transform="translate(1008 64)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -78,8 +81,9 @@
   <rect x="14" y="10" width="115" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="4.6"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">5. Work alone</text>
-  <text class="name" x="14" y="47">Novelty list, iterati…</text>
-  <text class="meta" x="14" y="67">1 agent · fresh context</text>
+  <text class="name" x="14" y="43">Novelty list,</text>
+  <text class="name" x="14" y="59">iteration 2</text>
+  <text class="meta" x="14" y="75">1 agent · fresh context</text>
 </g>
 <g class="card" transform="translate(1008 182)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -87,8 +91,9 @@
   <rect x="14" y="10" width="147" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7.2" y="2.2" width="5.6" height="3.8" rx="1"/><path d="M10 6v2.2M4.3 10.6V8.6h11.4v2"/><rect x="2.2" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="7.9" y="11.2" width="4.2" height="6.2" rx="1.1"/><rect x="13.6" y="11.2" width="4.2" height="6.2" rx="1.1"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">6. Work each apart</text>
-  <text class="name" x="14" y="47">Counterfactuals, iter…</text>
-  <text class="meta" x="14" y="67">1 per item · isolated</text>
+  <text class="name" x="14" y="43">Counterfactuals,</text>
+  <text class="name" x="14" y="59">iteration 3</text>
+  <text class="meta" x="14" y="75">1 per item · isolated</text>
 </g>
 <g class="card" transform="translate(1332 123)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -96,8 +101,9 @@
   <rect x="14" y="10" width="115" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="4.6"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">7. Work alone</text>
-  <text class="name" x="14" y="47">Novelty list, iterati…</text>
-  <text class="meta" x="14" y="67">1 agent · fresh context</text>
+  <text class="name" x="14" y="43">Novelty list,</text>
+  <text class="name" x="14" y="59">iteration 3</text>
+  <text class="meta" x="14" y="75">1 agent · fresh context</text>
 </g>
 <g class="card" transform="translate(1656 123)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
@@ -106,8 +112,9 @@
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="4.6"/></g></g>
   <text class="tag" x="35" y="22.5" fill="#004D2A">8. Work alone</text>
   <text class="out-pill" x="204" y="22" text-anchor="end">Output</text>
-  <text class="name" x="14" y="47">Sample 3, render and…</text>
-  <text class="meta" x="14" y="67">1 agent · main session · image</text>
+  <text class="name" x="14" y="43">Sample 3, render and</text>
+  <text class="name" x="14" y="59">pick one at random</text>
+  <text class="meta" x="14" y="75">1 agent · main session · image</text>
 </g>
   <text class="edge-label" x="306" y="155" text-anchor="middle">5 options</text>
   <text class="edge-label" x="468" y="271" text-anchor="middle">5 options</text>

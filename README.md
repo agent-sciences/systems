@@ -4,6 +4,8 @@ Ready-to-run multi-agent workflows grounded in Agent Management Science. Click a
 
 [**Open this collection in Agent Systems Studio →**](https://agent-sciences.github.io/builder/?repo=agent-sciences%2Fsystems&ref=main)  ·  [Agent Sciences Research Initiative →](https://agent-sciences.org/)
 
+Each workflow includes a recorded example and a direct answer to the same input on the same model. The [recording sources](./recordings.json) identify the sessions, study trials, and image renders.
+
 ## Workflows
 
 | Workflow | What it does | AMS Principles | Best on | Studio |

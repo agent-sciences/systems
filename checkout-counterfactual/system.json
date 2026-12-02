@@ -51,5 +51,20 @@
       "task": "Read the counterfactual's result: what the old code and the proposed edit return on the changed receipt, and the register's label. Reflect on how each performed and on other rules that could explain the receipts. Then install the best expression. You may keep the old expression, retain the proposed edit or revise it. Report the final expression for this offer and any observed contradiction.",
       "outputLabel": "Installed expression and evidence"
     }
-  ]
+  ],
+  "exampleRun": {
+    "inputs": {
+      "store": "Store 2, dinner offer. Each receipt has two facts, [own_bag, pickup] (1 = yes, 0 = no). The register’s label is correct (1 = discount), and one fact alone decides the discount.\nCurrent code: return False\nFour labeled receipts:\n1. [1, 1] → code 0, register 1\n2. [1, 1] → code 0, register 1\n3. [1, 1] → code 0, register 1\n4. [0, 0] → code 0, register 0\nReturn expressions: False, True, own_bag, pickup, not own_bag, not pickup, own_bag and pickup, own_bag or pickup, own_bag != pickup, own_bag == pickup, own_bag and not pickup, pickup and not own_bag, not (own_bag or pickup), not (own_bag and pickup), own_bag or not pickup, pickup or not own_bag",
+      "evidence": "Register’s labels, for Test edit to look up only the changed receipt it chose: [0, 0] → 0; [0, 1] → 0; [1, 0] → 1; [1, 1] → 1"
+    },
+    "model": "Qwen2.5-7B-Instruct (Q4_K_M)",
+    "output": "**Installed expression:** `own_bag or pickup`\n\n**Proposed edit:** `own_bag or pickup`\n\n**Diagnostic receipt:** `own_bag = 0`, `pickup = 1`. The proposed edit returned 1. The register returned 0.\n\n**Did this receipt contradict the proposal?** Yes.",
+    "mode": "Store 2, dinner offer",
+    "note": "The installed expression, proposal and diagnostic receipt are displayed from the structured fields of the recorded checkout trial.",
+    "singlePrompt": {
+      "prompt": "Using the supplied receipts and evidence, give the return expression you would install for this offer, your proposed edit, and whether any observed receipt contradicts the proposed edit. Use only a listed expression.\n\nStore records: Store 2, dinner offer. Each receipt has two facts, [own_bag, pickup] (1 = yes, 0 = no). The register’s label is correct (1 = discount), and one fact alone decides the discount.\nCurrent code: return False\nFour labeled receipts:\n1. [1, 1] → code 0, register 1\n2. [1, 1] → code 0, register 1\n3. [1, 1] → code 0, register 1\n4. [0, 0] → code 0, register 0\nReturn expressions: False, True, own_bag, pickup, not own_bag, not pickup, own_bag and pickup, own_bag or pickup, own_bag != pickup, own_bag == pickup, own_bag and not pickup, pickup and not own_bag, not (own_bag or pickup), not (own_bag and pickup), own_bag or not pickup, pickup or not own_bag\n\nRegister lookup table: Register’s labels, for Test edit to look up only the changed receipt it chose: [0, 0] → 0; [0, 1] → 0; [1, 0] → 1; [1, 1] → 1",
+      "output": "own_bag != pickup",
+      "model": "Qwen2.5-7B-Instruct (Q4_K_M)"
+    }
+  }
 }
