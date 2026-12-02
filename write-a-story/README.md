@@ -35,7 +35,7 @@ Topic: A bear
 ### Inputs
 - **Topic** *(required)* — supplied by the user prompt.
 
-### Step 1 · Generate premises *(Unusual options)*
+### Step 1 · Generate premises *(Sample diverse ideas)*
 - **How to run:** 1 fresh subagent generating **5 distinct, non-cliché options** (`O1`–`O5`) via tail sampling—briefly verbalize a rough probability (aiming for uncommon options ≤ 0.10) so the model avoids default clichés, and keep all 5 options intact.
 - **Allowed input:** **Topic** *(system input)*
 - **Task:** Invent distinct story premises with varied conflicts and a consequential choice for a character. Write two sentences per premise explaining who wants what and what gets in the way.

@@ -33,9 +33,9 @@
 <g class="card" transform="translate(36 64)">
   <rect class="card-bg" width="216" height="82" rx="10" ry="10"/>
   <rect x="0" y="0" width="5" height="82" rx="2.5" fill="#004D2A"/>
-  <rect x="14" y="10" width="147" height="18" rx="9" fill="#EDF2EF"/>
+  <rect x="14" y="10" width="179" height="18" rx="9" fill="#EDF2EF"/>
   <g transform="translate(20 13) scale(0.6)"><g fill="none" stroke="#004D2A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.2" cy="10" r="2" fill="#004D2A" stroke="none"/><path d="M6 9L13.5 4.5M6 10h7.5M6 11l7.5 4.5"/><circle cx="15.5" cy="4.2" r="1.5"/><circle cx="15.5" cy="10" r="1.5"/><circle cx="15.5" cy="15.8" r="1.5"/></g></g>
-  <text class="tag" x="35" y="22.5" fill="#004D2A">1. Unusual options</text>
+  <text class="tag" x="35" y="22.5" fill="#004D2A">1. Sample diverse ideas</text>
   <text class="name" x="14" y="47">Generate premises</text>
   <text class="meta" x="14" y="67">5 unusual options · 1 call</text>
 </g>
